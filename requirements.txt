@@ -1,0 +1,7 @@
+huggingface_hub
+pyarrow
+numpy
+pandas
+matplotlib
+soundfile
+jupyter
