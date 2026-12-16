@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>DELPHI: all audio</title>
+<style>
+body{font:14px system-ui;margin:0;background:#f5f6f7;color:#1c2126}
+header{position:sticky;top:0;z-index:1;background:#fff;border-bottom:1px solid #d5d9dd;padding:10px 16px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+select,button{font:inherit;padding:4px 8px}details{padding:10px 16px 0;max-width:80ch;line-height:1.5}
+#list{padding:12px 16px;display:grid;gap:12px;max-width:1300px}
+.card{background:#fff;border:1px solid #d5d9dd;padding:8px}.card.on{outline:3px solid #b3261e}
+.pic{position:relative;cursor:pointer;display:block;width:100%;border:0;padding:0;background:none}.pic img{width:100%;aspect-ratio:1200/384;display:block}
+.pic i{position:absolute;top:0;bottom:0;width:2px;background:#b3261e;display:none}.on .pic i{display:block}
+.pic span{position:absolute;left:3px;font-size:11px;background:#ffffffc0;padding:0 3px}
+.meta{display:flex;gap:14px;flex-wrap:wrap;margin-top:6px;color:#56606a}.meta b{color:#1c2126}
+</style>
+<header><b>All audio</b>
+<label>Show <select id="kind"><option value="all">everything</option><option value="b">burst pulses (buzzes)</option><option value="k">click trains</option><option value="w">whistles</option><option value="mix">whistle + buzz together</option><option value="now">buzz or clicks, no whistle</option><option value="none">none of these found</option></select></label>
+<label>Year <select id="year"></select></label>
+<label>Sort <select id="sort"><option value="top">strongest first</option><option value="rand">shuffled</option><option value="file">file order</option></select></label>
+<label>Speed <select id="speed"><option value="1">normal</option><option value=".5">1/2</option><option value=".25">1/4</option></select></label>
+<button id="prev">Prev</button><span id="count"></span><button id="next">Next</button></header>
+<details open><summary>How to read these</summary>
+Each picture is up to 12 seconds wide and 0 to 48 kHz tall. Click to play from that point; click again to stop.
+<b>Whistles</b> are thin curves. <b>Click trains</b> are evenly spaced vertical lines, used mainly for echolocation. <b>Burst pulses</b> are dark solid blocks, often with fine horizontal stripes.
+The sorting is a rough automatic guess, not expert labels: splashes and boat noise slip in, and faint sounds are missed. You can only hear up to about 20 kHz, so some of what you see is silent to you at normal speed. Try 1/4.</details>
+<main id="list"></main><script src="panels.js"></script><script>
+const $=i=>document.getElementById(i),N=20,A=new Audio();let page=0,L=[],cur=null;
+const has={w:p=>p.w>=.1,k:p=>p.k>=.5,b:p=>p.b>=.15};
+const pick={all:()=>1,...has,mix:p=>has.w(p)&&has.b(p),now:p=>p.w==0&&(has.b(p)||has.k(p)),none:p=>!has.w(p)&&!has.k(p)&&!has.b(p)};
+const score={all:p=>p.w+p.k+p.b,w:p=>p.w,k:p=>p.k,b:p=>p.b,mix:p=>Math.min(p.w,p.b),now:p=>p.b+p.k,none:()=>0};
+const rnd=s=>{let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0),16777619);h^=h>>>13;h=Math.imul(h,1540483477);return(h^h>>>15)>>>0};
+const ys={};P.forEach(p=>ys[p.y]=(ys[p.y]||0)+1);$('year').append(new Option('all',''),...Object.keys(ys).map(y=>new Option(`${y} (${ys[y]})`,y)));
+for(const o of $('kind').options)o.text+=` (${P.filter(pick[o.value]).length})`;
+function load(){const k=$('kind').value,y=$('year').value,s=$('sort').value;L=P.filter(p=>pick[k](p)&&(!y||p.y==y));
+ if(s==='top')L.sort((a,b)=>score[k](b)-score[k](a));if(s==='rand')L.sort((a,b)=>rnd(a.f)-rnd(b.f));page=0;draw()}
+function stop(){A.pause();cur?.classList.remove('on');cur=null}
+function draw(){stop();const n=Math.max(1,Math.ceil(L.length/N));page=Math.min(Math.max(page,0),n-1);$('count').textContent=`page ${page+1} of ${n} (${L.length} panels)`;
+ $('list').replaceChildren(...L.slice(page*N,page*N+N).map(p=>{const c=document.createElement('div');c.className='card';
+  c.innerHTML=`<button class="pic" aria-label="Play ${p.f}"><img loading="lazy" alt="Spectrogram ${p.f}" src="${p.f}.webp"><span style="top:2px">48 kHz</span><span style="top:calc(50% - 8px)">24</span><span style="bottom:2px">0</span><i></i></button><div class="meta"><b>${p.y}, hydrophone ${p.h}</b><span>${p.d} s long</span><span>whistle ${p.w} s</span><span>click train ${p.k} s</span><span>buzz ${p.b} s</span><span>${p.f}</span></div>`;
+  c.firstChild.onclick=e=>{if(cur===c)return stop();stop();cur=c;c.classList.add('on');const r=c.firstChild.getBoundingClientRect(),t=e.detail?Math.max(0,(e.clientX-r.left)/r.width*12):0;
+   A.src=p.f+'.ogg';A.preservesPitch=false;A.onloadedmetadata=()=>{A.playbackRate=+$('speed').value;A.currentTime=t<p.d?t:0;A.play()}};return c}));scrollTo(0,0)}
+(function tick(){if(cur)cur.querySelector('i').style.left=A.currentTime/12*100+'%';requestAnimationFrame(tick)})();
+A.onended=stop;$('speed').onchange=()=>A.playbackRate=+$('speed').value;$('kind').onchange=$('year').onchange=$('sort').onchange=load;$('prev').onclick=()=>{page--;draw()};$('next').onclick=()=>{page++;draw()};load();
+</script></html>

@@ -27,8 +27,13 @@ Things to know:
 - `SW_Luna` means "Luna's signature whistle type", **not** "Luna made this sound". Dolphins copy each other.
 - The labels cover November 2019 to March 2020 only.
 - The unlabelled audio gives year and hydrophone, but no date or recording name.
-- `whistle_type` holds 90 finer sub-types that the dataset page does not explain.
+- `whistle_type` holds 90 finer sub-types, which partly reflect where a looping whistle was cut.
 - There is no behaviour data, so this dataset alone cannot show what a whistle means.
+
+## Findings so far
+[`analysis/FINDINGS.md`](analysis/FINDINGS.md): what holds up, what does not, and warnings about the labels (Dec 16, 2026).
+
+To browse all 114 h as clickable spectrograms (7.6 GB, stays on your machine): `python scripts/export_all_audio.py`, then open `data/all_audio/index.html`.
 
 ## Notebooks
 1. [`01_sequence_check`](notebooks/01_sequence_check.ipynb): are there enough back-to-back whistles, and does order matter?
@@ -40,7 +45,7 @@ Things to know:
 ## Next
 - [ ] Read the 2024 preprint in full and list which claims can be tested independently
 - [ ] Repeat the order test on the 90 sub-types
-- [ ] Do the last two or three whistles predict the next better than the last one alone?
+- [x] Do the last two or three whistles predict the next better than the last one alone? Two helps a little, three does not
 - [ ] Ask the OpenWhistle authors about sub-type definitions, labelling completeness and behaviour data
 
 ## Credit
