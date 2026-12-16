@@ -14,7 +14,7 @@ jupyter notebook notebooks/
 ```
 
 ## Data
-[OpenWhistle](https://arxiv.org/abs/2609.34839): whistles from a small resident pod at Dolphin Reef, Eilat. Downloaded into `data/` (not committed), pinned to exact versions.
+[OpenWhistle](https://arxiv.org/abs/2609.34839): whistles from a small resident pod at Dolphin Reef, Eilat. Audio is downloaded into `data/openwhistle/` (not committed), pinned to exact versions. A small table of every labelled whistle is in [`data/whistles.csv`](data/whistles.csv).
 
 | Folder in `data/openwhistle/` | Contents | Size |
 |---|---|---|
