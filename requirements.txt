@@ -1,7 +1,11 @@
 huggingface_hub
-pyarrow
+jupyter
+matplotlib
 numpy
 pandas
-matplotlib
+pillow
+pyarrow
+scikit-learn
+scipy
 soundfile
-jupyter
+torch
