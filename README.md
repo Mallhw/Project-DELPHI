@@ -33,6 +33,7 @@ Things to know:
 ## Notebooks
 1. [`01_sequence_check`](notebooks/01_sequence_check.ipynb): are there enough back-to-back whistles, and does order matter?
 2. [`02_order_breakdown`](notebooks/02_order_breakdown.ipynb): which types and pairs drive the order effects? Runs from `whistles.csv` alone. Repeats are spread over most types (Dana repeats *less* than chance); the direction effect rests mainly on Nana → Yosefa (median gap 0.21 s) and Neo → Dana, and is partly explained by position in the bout.
+3. [`03_yosefa`](notebooks/03_yosefa.ipynb): Yosefa, a visiting *T. aduncus*, in a *T. truncatus* pod. Nana → Yosefa is more common than chance and faster than its bout position predicts (0.21 s vs ~0.39 s); the reverse is rarer and slower. The Yosefa whistles after Nana look like Yosefa's own, not copies. Has timelines, cleaned pitch tracks, spectrograms and audio. Needs the `classification` download.
 
 ## Prior work to build on
 - [Whistle variability and social acoustic interactions in bottlenose dolphins](https://www.biorxiv.org/content/10.1101/2024.10.15.618471v1) (2024 preprint): reports signature-whistle sub-types and turn-taking. Closest to this project.
