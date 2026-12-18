@@ -6,3 +6,7 @@ matplotlib
 soundfile
 jupyter
 scipy
+torch
+torchaudio
+transformers
+scikit-learn
