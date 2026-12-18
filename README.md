@@ -41,6 +41,15 @@ Things to know:
 3. [`03_yosefa`](notebooks/03_yosefa.ipynb): Yosefa, a visiting *T. aduncus*, in a *T. truncatus* pod. Nana → Yosefa is more common than chance and faster than its bout position predicts (0.21 s vs ~0.39 s); the reverse is rarer and slower. The Yosefa whistles after Nana look like Yosefa's own, not copies. Has timelines, cleaned pitch tracks, spectrograms and audio. Needs the `classification` download.
 4. [`04_ast_classifier`](notebooks/04_ast_classifier.ipynb): whistle-type classifier with AST (Audio Spectrogram Transformer, AudioSet weights). Feeding 44.1 kHz audio as if it were 16 kHz ("slowed") lifts a frozen-AST linear probe from 51.5 to 77.2 macro-F1 (paper's best frozen model: 62.0). Fine-tuned: 82.2 macro-F1 on the benchmark test set, 87.6% on 5,316 unseen labelled whistles. Most errors are Nana ↔ Yosefa, concentrated in Yosefa sub-type 58 and right after Nana. Train with `scripts/finetune_ast.py` (~1 h on an M5 Pro), predict with `scripts/predict_ast.py`; the model is saved to `data/models/` (not committed).
 
+## Findings beyond the notebooks
+[`docs/findings_2026-12-18.md`](docs/findings_2026-12-18.md) collects results from scripts rather than notebooks:
+- **Best encoder:** the lab's own dolphin wav2vec2 (layer 4), used frozen, beats AST, Perch 2.0 and the ESP models. It scores 83.6 macro-F1 and clustering NMI 0.50.
+- **Label provenance:** the OpenWhistle labels were proposed by a detector and ARTwarp, then corrected by one expert (κ = 0.76), so scores in the mid-80s are at the label-noise ceiling.
+- **SIGID:** only Luna and Neo pass the 75% rule, and Yosefa barely repeats her own whistle.
+- **Recording setup:** the t-SNE map ([figure](figures/tsne_whistles.png)) shows the 2021–24 detections grouping by year and hydrophone, not by dolphin. This effect has to be removed before labelling those years.
+
+`scripts/label_unlabelled.py` runs the authors' VGG16 detector, then our classifier, over the 114 h unlabelled set. It saves every detected clip to `data/labels/`.
+
 ## Prior work to build on
 - [Whistle variability and social acoustic interactions in bottlenose dolphins](https://www.biorxiv.org/content/10.1101/2024.10.15.618471v1) (2024 preprint): reports signature-whistle sub-types and turn-taking. Closest to this project.
 - [Dolph2Vec](https://arxiv.org/abs/2606.12503) (2026): self-supervised model trained on the same pod.
@@ -50,7 +59,10 @@ Things to know:
 - [ ] Read the 2024 preprint in full and list which claims can be tested independently
 - [ ] Repeat the order test on the 90 sub-types
 - [ ] Do the last two or three whistles predict the next better than the last one alone?
-- [ ] Ask the OpenWhistle authors about sub-type definitions, labelling completeness and behaviour data
+- [ ] Ask the OpenWhistle authors about sub-type definitions, labelling completeness and behaviour data, and for recording IDs of the pretraining pieces (needed for SIGID and channel checks on 2021–24)
+- [ ] Remove the year/hydrophone effect from embeddings, then cluster 2021–24 to look for new whistle types
+- [ ] Fine-tune the dolphin wav2vec2 with an "other" class and relabel the saved clips
+- [ ] Blind relabel of 100 Nana/Yosefa whistles to measure label noise
 
 ## Credit
 OpenWhistle is by Mustun, Semenzin, Dessi, Robin Guerrero, Orhan, Emanuelli, Rossi, Lakretz, de Polavieja and Sumbre, licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Figures in the notebooks are derived from it. This project is not affiliated with the authors.
