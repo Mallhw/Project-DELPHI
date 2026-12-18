@@ -5,6 +5,11 @@
 Do bottlenose dolphins arrange their whistles in ways that carry information? Nobody has shown that dolphins have a language. This project starts with the part that can be tested: is there structure in the order of their whistles, and does it hold up?
 
 ## Setup
+Quickest (any Mac with git + Python 3.9+; uses `uv` if installed): sets up `.venv`, downloads the labelled audio if missing, opens notebook 03.
+```bash
+./scripts/run_notebooks.sh
+```
+Or by hand:
 ```bash
 python3.11 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
