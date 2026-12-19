@@ -1,0 +1,101 @@
+id,group,file,row,start,year,hydrophone
+c001,click train,train-00078-of-00142.parquet,121,4.484,2021,channel_0
+c002,random,train-00128-of-00142.parquet,182,1.395,2021,channel_0
+c003,random,train-00079-of-00142.parquet,79,11.171,2021,channel_0
+c004,random,train-00119-of-00142.parquet,118,1.008,2020,channel_0
+c005,click train,train-00093-of-00142.parquet,50,22.677,2021,channel_0
+c006,random,train-00044-of-00142.parquet,103,1.633,2024,channel_1
+c007,burst pulse,train-00131-of-00142.parquet,187,23.411,2021,channel_0
+c008,burst pulse,train-00075-of-00142.parquet,163,0.189,2023,channel_1
+c009,random,train-00015-of-00142.parquet,28,79.388,2021,channel_0
+c010,random,train-00036-of-00142.parquet,5,2.285,2023,channel_0
+c011,click train,train-00121-of-00142.parquet,145,4.422,2021,channel_0
+c012,random,train-00109-of-00142.parquet,92,0.615,2023,channel_1
+c013,burst pulse,validation-00012-of-00017.parquet,131,0.343,2023,channel_1
+c014,burst pulse,train-00090-of-00142.parquet,153,0.237,2023,channel_1
+c015,random,train-00134-of-00142.parquet,47,1.541,2021,channel_0
+c016,random,train-00131-of-00142.parquet,41,50.334,2021,channel_0
+c017,click train,train-00115-of-00142.parquet,43,1.228,2021,channel_0
+c018,random,validation-00012-of-00017.parquet,87,10.49,2023,channel_2
+c019,random,train-00008-of-00142.parquet,199,2.862,2021,channel_0
+c020,random,train-00034-of-00142.parquet,107,7.304,2023,channel_0
+c021,click train,train-00056-of-00142.parquet,89,2.733,2021,channel_0
+c022,click train,train-00077-of-00142.parquet,45,5.714,2023,channel_1
+c023,random,train-00033-of-00142.parquet,140,1.586,2021,channel_0
+c024,random,train-00008-of-00142.parquet,102,0.193,2023,channel_1
+c025,random,train-00009-of-00142.parquet,39,72.313,2021,channel_0
+c026,random,train-00046-of-00142.parquet,189,0.403,2021,channel_0
+c027,random,train-00130-of-00142.parquet,7,6.122,2023,channel_2
+c028,burst pulse,train-00111-of-00142.parquet,77,3.875,2023,channel_1
+c029,random,train-00085-of-00142.parquet,5,4.043,2023,channel_0
+c030,burst pulse,train-00141-of-00142.parquet,43,2.75,2021,channel_0
+c031,click train,train-00045-of-00142.parquet,92,15.68,2023,channel_0
+c032,random,train-00077-of-00142.parquet,12,8.227,2024,channel_1
+c033,random,train-00014-of-00142.parquet,10,3.134,2021,channel_0
+c034,random,train-00093-of-00142.parquet,177,7.016,2021,channel_0
+c035,random,validation-00011-of-00017.parquet,161,2.443,2024,channel_1
+c036,click train,train-00026-of-00142.parquet,15,0.049,2020,channel_0
+c037,burst pulse,train-00114-of-00142.parquet,129,7.07,2021,channel_0
+c038,burst pulse,train-00068-of-00142.parquet,15,11.041,2021,channel_0
+c039,random,train-00002-of-00142.parquet,42,0.135,2020,channel_0
+c040,random,train-00084-of-00142.parquet,6,16.015,2023,channel_1
+c041,burst pulse,train-00073-of-00142.parquet,70,2.185,2023,channel_1
+c042,random,validation-00009-of-00017.parquet,173,4.117,2023,channel_1
+c043,random,train-00018-of-00142.parquet,171,0.007,2021,channel_0
+c044,click train,train-00063-of-00142.parquet,63,25.012,2021,channel_0
+c045,click train,train-00097-of-00142.parquet,84,0.126,2020,channel_0
+c046,random,train-00118-of-00142.parquet,20,13.639,2021,channel_0
+c047,random,train-00095-of-00142.parquet,23,4.173,2023,channel_0
+c048,burst pulse,train-00036-of-00142.parquet,36,4.793,2023,channel_1
+c049,random,validation-00006-of-00017.parquet,45,11.645,2021,channel_0
+c050,random,train-00125-of-00142.parquet,104,8.458,2021,channel_0
+c051,burst pulse,train-00023-of-00142.parquet,144,4.509,2023,channel_1
+c052,random,train-00044-of-00142.parquet,125,4.699,2019,channel_0
+c053,random,validation-00014-of-00017.parquet,181,15.047,2021,channel_0
+c054,random,validation-00015-of-00017.parquet,45,2.794,2021,channel_0
+c055,click train,validation-00002-of-00017.parquet,80,0.091,2020,channel_0
+c056,random,train-00026-of-00142.parquet,146,0.123,2023,channel_0
+c057,click train,train-00014-of-00142.parquet,16,0.571,2021,channel_0
+c058,random,validation-00009-of-00017.parquet,133,3.955,2021,channel_0
+c059,burst pulse,validation-00016-of-00017.parquet,196,3.541,2023,channel_1
+c060,random,train-00062-of-00142.parquet,53,1.998,2023,channel_0
+c061,random,train-00098-of-00142.parquet,46,13.898,2021,channel_0
+c062,random,train-00005-of-00142.parquet,50,0.878,2023,channel_0
+c063,random,train-00099-of-00142.parquet,6,3.883,2021,channel_0
+c064,random,train-00060-of-00142.parquet,69,4.379,2024,channel_1
+c065,random,train-00082-of-00142.parquet,11,6.104,2021,channel_0
+c066,click train,train-00009-of-00142.parquet,131,0.039,2020,channel_0
+c067,burst pulse,train-00015-of-00142.parquet,65,0.462,2021,channel_0
+c068,click train,train-00023-of-00142.parquet,199,2.133,2021,channel_0
+c069,random,train-00106-of-00142.parquet,108,0.34,2023,channel_0
+c070,burst pulse,train-00051-of-00142.parquet,28,3.758,2023,channel_0
+c071,random,train-00032-of-00142.parquet,73,0.469,2023,channel_1
+c072,random,train-00002-of-00142.parquet,138,18.556,2024,channel_0
+c073,random,train-00078-of-00142.parquet,174,6.323,2024,channel_1
+c074,random,train-00019-of-00142.parquet,11,0.495,2021,channel_0
+c075,burst pulse,train-00089-of-00142.parquet,65,0.102,2023,channel_1
+c076,burst pulse,train-00141-of-00142.parquet,82,1.328,2023,channel_1
+c077,click train,train-00051-of-00142.parquet,34,0.326,2023,channel_0
+c078,click train,train-00132-of-00142.parquet,170,7.462,2021,channel_0
+c079,random,train-00066-of-00142.parquet,138,22.683,2024,channel_1
+c080,random,train-00022-of-00142.parquet,157,1.969,2021,channel_0
+c081,random,train-00077-of-00142.parquet,115,0.269,2023,channel_1
+c082,click train,train-00016-of-00142.parquet,139,0.011,2023,channel_1
+c083,random,train-00138-of-00142.parquet,139,20.05,2021,channel_0
+c084,random,train-00033-of-00142.parquet,69,16.123,2021,channel_0
+c085,random,train-00059-of-00142.parquet,176,0.813,2023,channel_0
+c086,click train,train-00050-of-00142.parquet,98,0.329,2021,channel_0
+c087,random,train-00035-of-00142.parquet,148,1.141,2023,channel_0
+c088,random,train-00099-of-00142.parquet,97,8.273,2023,channel_0
+c089,burst pulse,train-00118-of-00142.parquet,181,6.723,2023,channel_1
+c090,burst pulse,train-00046-of-00142.parquet,12,9.687,2019,channel_0
+c091,random,train-00008-of-00142.parquet,80,1.618,2024,channel_1
+c092,click train,train-00051-of-00142.parquet,15,16.078,2023,channel_0
+c093,random,train-00011-of-00142.parquet,148,2.008,2021,channel_0
+c094,random,validation-00009-of-00017.parquet,72,32.043,2019,channel_0
+c095,burst pulse,train-00108-of-00142.parquet,148,30.914,2021,channel_0
+c096,burst pulse,train-00106-of-00142.parquet,69,5.855,2023,channel_1
+c097,random,train-00070-of-00142.parquet,10,20.319,2021,channel_0
+c098,random,train-00007-of-00142.parquet,38,6.223,2021,channel_0
+c099,click train,train-00030-of-00142.parquet,32,2.281,2021,channel_0
+c100,random,train-00063-of-00142.parquet,26,7.696,2021,channel_0
