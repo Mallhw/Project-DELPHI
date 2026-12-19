@@ -143,3 +143,20 @@ If overlaps were "call Bob, Bob answers", the first whistle (the copy) should be
   - Overlap degrades contour tracking: overlapping whistles score less typical overall, 1.5 vs 1.2.
   - Close associates may copy accurately.
 - **What would settle it:** caller identity, from video or localisation.
+
+### Addendum 2: cleaner leader/follower test (`p4_network/leader_follower_clean.py`)
+
+Each whistle is scored only on its *unoverlapped* part: the leader before the follower starts, the follower after the leader ends. The baseline scores non-overlapping repeats on exactly the same start and end stretches. A reversed control (leader end vs follower start) gives 58%, which confirms that whistle endings vary more than starts, so the matched baseline is needed.
+
+| | Leader off-typical | Follower off-typical | Leader is the less typical one |
+|---|---|---|---|
+| Overlapping same-type pairs (n = 303) | 0.79 kHz | **1.62 kHz** | 38% |
+| Matched baseline, ordinary repeats (n = 1,488) | 0.70 kHz | 0.99 kHz | 43% |
+
+- **Overall,** overlapping pairs differ from the baseline at p = 0.002 (Mann–Whitney). The second whistle is 0.63 kHz further from typical than in ordinary repeats; the first whistle is about normal.
+- **Neo drives it** (n = 102, p < 0.0001): the second whistle is +0.75 kHz off and the first is normal. **Luna shows nothing** beyond the baseline (p = 0.36).
+- **Reading:** the "call with a copy, then the owner answers" prediction is not supported. The pattern fits **"owner whistles first, someone else copies it with modifications"**, as King et al. (2013, Proc. R. Soc. B) report for mothers and calves and for allied males.
+- **Caveats:**
+  - The tracker can be pulled by the leader's tail in the follower's clip.
+  - The second whistle could be Neo's own variant rather than another animal's copy.
+  - Caller identity is unknown.
