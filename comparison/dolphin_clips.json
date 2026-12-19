@@ -1,0 +1,23 @@
+{
+ "nana": {
+  "id": "Whistle5182",
+  "recording": "Exp_07_Mar_2020_1145am",
+  "start_s": "320.439",
+  "source_rate": 44100,
+  "seconds": 0.94
+ },
+ "luna": {
+  "id": "Whistle6591",
+  "recording": "Exp_07_Dec_2019_1145am",
+  "start_s": "969.052",
+  "source_rate": 44100,
+  "seconds": 0.89
+ },
+ "neo": {
+  "id": "Whistle150",
+  "recording": "Exp_04_Mar_2020_1345pm",
+  "start_s": "1171.145",
+  "source_rate": 44100,
+  "seconds": 0.88
+ }
+}
