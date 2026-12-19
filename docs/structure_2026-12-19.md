@@ -175,3 +175,28 @@ Idea: two dolphins at different distances should differ more in received level t
 
 - **The test is uninformative.** The two-dolphin control shows a *smaller* difference than the one-dolphin control. That's likely because the dataset's SNR is measured against the background noise in each whistle's own window, which overlapping whistles share, and because whistle loudness varies a lot within one animal.
 - **Next step:** caller identity needs localisation (simultaneous multi-hydrophone recording) or video.
+
+## Triangulation: some 2023–24 channels were recorded simultaneously (`analysis/structure/triang/`)
+
+The pretraining metadata gives `start_time` and `end_time` within each recording, but no recording ID.
+
+- **Finding simultaneous pairs.** 437 cross-channel pairs in 2023–24 share an identical window. GCC-PHAT on the 96 kHz audio, with edges tapered and |lag| < 0.2 ms excluded, flags pairs where the two halves agree on the delay to within 2 ms: 11.7%, against 0.7% for cross-channel controls that can't be simultaneous.
+  - **46 confirmed simultaneous windows (7.7 min):** 41 in 2023 (ch0 + ch1), 5 in 2024.
+  - **Hydrophone spacing.** Background delays pile up at ±15–17.5 ms, so the hydrophones are about 26 m apart. With two hydrophones this gives a **direction**, not a 2D position.
+  - The earlier assumption that "channels don't overlap" was wrong for these windows.
+- **Locating each whistle.**
+  - A multi-peak tracker plus a pitch-masked, PHAT-weighted cross-spectrum gives each whistle its own delay. A 1 s misaligned null sets the quality cut.
+  - **614 whistles located.** 99% have |delay| ≤ 18 ms, the physical limit. The two halves of each whistle agree to a median 0.48 ms.
+  - **One-dolphin reference** (loops of one whistle under 0.25 s apart): median delay difference 0.27 ms, 95th percentile 2.55 ms.
+- **Results.**
+  - **Same-shape whistles 0.25–3 s apart (n = 576):**
+    - Never a big direction jump: 0% over 8 ms.
+    - Moderate shifts grow with the gap (6% → 8% → 19%), as expected from one dolphin swimming.
+    - If even 10% were copies by an animal elsewhere, about 4–5 big jumps would be expected; 0 were seen (p ≈ 0.01).
+  - **Different-shape whistles (n = 2,602):** 7–8% over 8 ms and 21–27% over 2.55 ms. Different whistle shapes come from different places, which is independent physical support for "one whistle shape = one individual".
+  - **Overlapping whistles:** 17% of time-overlapping pairs come from different places, a lower bound since harmonics count as the same place. So two or more dolphins often whistle at once.
+  - **Same-shape overlaps:** only 26, and 1 from a different place. Too few to test copying, and some may be the same whistle tracked twice.
+- **Limits.**
+  - Only 7.7 minutes, all 2023–24, so a different repertoire from the labelled 2019–20 set. The 2019–20 copying candidates (mono) can't be located.
+  - Two dolphins at the same bearing can't be separated.
+  - Only identical-window pairs were tested. About 257k overlapping-but-offset pairs remain, which would need a faster fingerprint search.
