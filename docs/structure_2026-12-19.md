@@ -132,3 +132,14 @@ None of the above can reach *meaning*, because OpenWhistle has no behaviour data
 2. **Caller identity.** Video or localisation would separate copying from self-overlap, and show who is answering whom.
 3. **Behaviour labels.** Needed to test whether sub-type shifts (test 3) or matching (test 4) go with particular situations.
 4. **Within-whistle detail.** Order between whistles carries little information, so remaining structure, if any, is more likely in contour variation, loops and timing. That calls for a finer contour model than the 30-point summaries used here.
+
+### Addendum: who copies whom? (`p4_network/leader_follower.py`)
+
+If overlaps were "call Bob, Bob answers", the first whistle (the copy) should be less typical than the second (Bob's own).
+
+- **Not seen.** The leader is the less typical whistle in 47% of 519 overlapping pairs (p = 0.91). The baseline for non-overlapping repeats is 49%.
+- **The exception is Nana (n = 30).** Her leader is *more* typical in 83% of pairs, which would fit "Nana calls, someone copies her back". The sample is small and the result isn't corrected for multiple tests.
+- **Why the test is inconclusive:**
+  - Overlap degrades contour tracking: overlapping whistles score less typical overall, 1.5 vs 1.2.
+  - Close associates may copy accurately.
+- **What would settle it:** caller identity, from video or localisation.
