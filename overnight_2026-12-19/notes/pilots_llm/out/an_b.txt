@@ -1,0 +1,282 @@
+primed_m1 items 6787 probability on the 10 symbols: mean 0.9487 min 0.706 | missing from top-80: 0.0
+primed_m2 items 6787 probability on the 10 symbols: mean 0.9481 min 0.004 | missing from top-80: 0.0
+primed_shuf_m1 items 6787 probability on the 10 symbols: mean 0.9545 min 0.718 | missing from top-80: 0.0
+zero_m1 items 6787 probability on the 10 symbols: mean 0.8737 min 0.102 | missing from top-80: 0.0009
+zero_shuf_m1 items 6787 probability on the 10 symbols: mean 0.8762 min 0.102 | missing from top-80: 0.0007
+
+primed_m1
+    n 6787
+    bits [1.907 1.833 1.985]
+    acc 0.593
+    n_sw 2996
+    which_bits 2.38
+    which_acc 0.419
+    vs unigram [-0.679 -0.73  -0.632]
+    vs cache [-0.098 -0.122 -0.076]
+    vs repeat-last [-0.25  -0.282 -0.221]
+    vs ngram2 [-0.127 -0.148 -0.108]
+    vs renewal [-0.103 -0.124 -0.084]
+    switch which-type vs renewal [-0.226 -0.262 -0.191]
+    renewal acc 0.575
+    acc vs renewal [0.018 0.011 0.026]
+    vs ngram3 [-0.062 -0.079 -0.046]
+    switch which-type vs ngram3 [-0.134 -0.16  -0.105]
+    ngram3 acc 0.584
+    acc vs ngram3 [0.009 0.003 0.014]
+    vs ngram+cache [-0.009 -0.023  0.004]
+    switch which-type vs ngram+cache [-0.038 -0.064 -0.014]
+    ngram+cache acc 0.592
+    acc vs ngram+cache [ 0.001 -0.005  0.006]
+    vs lstm_ens [0.013 0.002 0.023]
+    vs tf_ens [-0.016 -0.031 -0.001]
+    LLM-trigram by position in recording {'1-5': np.float64(0.002), '5-10': np.float64(-0.062), '10-20': np.float64(-0.062), '20-50': np.float64(-0.086), '50-200': np.float64(-0.07)}
+
+primed_m1 +temp
+    n 6787
+    bits [1.901 1.824 1.982]
+    acc 0.593
+    n_sw 2996
+    which_bits 2.382
+    which_acc 0.419
+    vs unigram [-0.686 -0.738 -0.636]
+    vs cache [-0.105 -0.127 -0.083]
+    vs repeat-last [-0.256 -0.288 -0.227]
+    vs ngram2 [-0.134 -0.155 -0.114]
+    vs renewal [-0.109 -0.129 -0.09 ]
+    switch which-type vs renewal [-0.225 -0.263 -0.187]
+    renewal acc 0.575
+    acc vs renewal [0.018 0.011 0.026]
+    vs ngram3 [-0.068 -0.085 -0.052]
+    switch which-type vs ngram3 [-0.132 -0.16  -0.101]
+    ngram3 acc 0.584
+    acc vs ngram3 [0.009 0.003 0.014]
+    vs ngram+cache [-0.015 -0.029 -0.003]
+    switch which-type vs ngram+cache [-0.036 -0.065 -0.01 ]
+    ngram+cache acc 0.592
+    acc vs ngram+cache [ 0.001 -0.005  0.006]
+    vs lstm_ens [ 0.007 -0.003  0.016]
+    vs tf_ens [-0.022 -0.037 -0.006]
+    LLM-trigram by position in recording {'1-5': np.float64(0.004), '5-10': np.float64(-0.067), '10-20': np.float64(-0.07), '20-50': np.float64(-0.096), '50-200': np.float64(-0.073)}
+
+primed_m2
+    n 6787
+    bits [1.913 1.836 1.992]
+    acc 0.591
+    n_sw 2996
+    which_bits 2.392
+    which_acc 0.419
+    vs unigram [-0.673 -0.728 -0.622]
+    vs cache [-0.093 -0.115 -0.07 ]
+    vs repeat-last [-0.244 -0.276 -0.215]
+    vs ngram2 [-0.122 -0.143 -0.102]
+    vs renewal [-0.097 -0.119 -0.077]
+    switch which-type vs renewal [-0.215 -0.252 -0.175]
+    renewal acc 0.575
+    acc vs renewal [0.016 0.009 0.024]
+    vs ngram3 [-0.056 -0.074 -0.039]
+    switch which-type vs ngram3 [-0.122 -0.152 -0.09 ]
+    ngram3 acc 0.584
+    acc vs ngram3 [0.007 0.001 0.012]
+    vs ngram+cache [-0.003 -0.016  0.01 ]
+    switch which-type vs ngram+cache [-0.027 -0.053 -0.   ]
+    ngram+cache acc 0.592
+    acc vs ngram+cache [-0.001 -0.007  0.005]
+    vs lstm_ens [0.019 0.007 0.031]
+    vs tf_ens [-0.01  -0.027  0.006]
+    LLM-trigram by position in recording {'1-5': np.float64(-0.001), '5-10': np.float64(-0.056), '10-20': np.float64(-0.054), '20-50': np.float64(-0.077), '50-200': np.float64(-0.067)}
+
+primed_m2 +temp
+    n 6787
+    bits [1.914 1.835 1.994]
+    acc 0.591
+    n_sw 2996
+    which_bits 2.393
+    which_acc 0.419
+    vs unigram [-0.673 -0.728 -0.62 ]
+    vs cache [-0.092 -0.114 -0.07 ]
+    vs repeat-last [-0.243 -0.276 -0.214]
+    vs ngram2 [-0.121 -0.143 -0.101]
+    vs renewal [-0.097 -0.119 -0.076]
+    switch which-type vs renewal [-0.214 -0.253 -0.173]
+    renewal acc 0.575
+    acc vs renewal [0.016 0.009 0.024]
+    vs ngram3 [-0.056 -0.074 -0.038]
+    switch which-type vs ngram3 [-0.121 -0.152 -0.088]
+    ngram3 acc 0.584
+    acc vs ngram3 [0.007 0.001 0.012]
+    vs ngram+cache [-0.002 -0.016  0.01 ]
+    switch which-type vs ngram+cache [-0.026 -0.053  0.001]
+    ngram+cache acc 0.592
+    acc vs ngram+cache [-0.001 -0.007  0.005]
+    vs lstm_ens [0.019 0.007 0.031]
+    vs tf_ens [-0.009 -0.026  0.007]
+    LLM-trigram by position in recording {'1-5': np.float64(0.003), '5-10': np.float64(-0.053), '10-20': np.float64(-0.054), '20-50': np.float64(-0.079), '50-200': np.float64(-0.068)}
+
+primed_shuf_m1
+    n 6787
+    bits [2.235 2.152 2.319]
+    acc 0.488
+    n_sw 4249
+    which_bits 2.305
+    which_acc 0.43
+    vs unigram [-0.358 -0.416 -0.305]
+    vs cache [0.019 0.002 0.036]
+    vs repeat-last [-0.27  -0.309 -0.233]
+    vs ngram2 [-0.233 -0.268 -0.202]
+    vs renewal [-0.214 -0.248 -0.185]
+    switch which-type vs renewal [-0.268 -0.312 -0.229]
+    renewal acc 0.417
+    acc vs renewal [0.071 0.058 0.084]
+    vs ngram3 [-0.198 -0.231 -0.171]
+    switch which-type vs ngram3 [-0.237 -0.277 -0.202]
+    ngram3 acc 0.429
+    acc vs ngram3 [0.059 0.046 0.073]
+    vs ngram+cache [0.028 0.013 0.043]
+    switch which-type vs ngram+cache [0.033 0.013 0.053]
+    ngram+cache acc 0.491
+    acc vs ngram+cache [-0.004 -0.01   0.003]
+    vs lstm_ens [ 0.008 -0.009  0.022]
+    vs tf_ens [-0.006 -0.024  0.011]
+    LLM-trigram by position in recording {'1-5': np.float64(-0.013), '5-10': np.float64(-0.184), '10-20': np.float64(-0.234), '20-50': np.float64(-0.256), '50-200': np.float64(-0.194)}
+
+primed_shuf_m1 +temp
+    n 6787
+    bits [2.233 2.148 2.318]
+    acc 0.488
+    n_sw 4249
+    which_bits 2.304
+    which_acc 0.43
+    vs unigram [-0.36  -0.42  -0.306]
+    vs cache [ 0.017 -0.     0.033]
+    vs repeat-last [-0.272 -0.313 -0.235]
+    vs ngram2 [-0.235 -0.272 -0.203]
+    vs renewal [-0.216 -0.251 -0.187]
+    switch which-type vs renewal [-0.269 -0.313 -0.228]
+    renewal acc 0.417
+    acc vs renewal [0.071 0.058 0.084]
+    vs ngram3 [-0.2   -0.234 -0.173]
+    switch which-type vs ngram3 [-0.238 -0.278 -0.202]
+    ngram3 acc 0.429
+    acc vs ngram3 [0.059 0.046 0.073]
+    vs ngram+cache [0.026 0.011 0.041]
+    switch which-type vs ngram+cache [0.032 0.012 0.052]
+    ngram+cache acc 0.491
+    acc vs ngram+cache [-0.004 -0.01   0.003]
+    vs lstm_ens [ 0.006 -0.011  0.02 ]
+    vs tf_ens [-0.008 -0.026  0.008]
+    LLM-trigram by position in recording {'1-5': np.float64(-0.008), '5-10': np.float64(-0.185), '10-20': np.float64(-0.238), '20-50': np.float64(-0.261), '50-200': np.float64(-0.195)}
+
+zero_m1
+    n 6787
+    bits [2.391 2.295 2.49 ]
+    acc 0.504
+    n_sw 2996
+    which_bits 2.823
+    which_acc 0.328
+    vs unigram [-0.195 -0.267 -0.123]
+    vs cache [0.385 0.343 0.431]
+    vs repeat-last [0.234 0.185 0.288]
+    vs ngram2 [0.356 0.308 0.408]
+    vs renewal [0.381 0.334 0.432]
+    switch which-type vs renewal [0.216 0.138 0.295]
+    renewal acc 0.575
+    acc vs renewal [-0.071 -0.083 -0.058]
+    vs ngram3 [0.422 0.377 0.47 ]
+    switch which-type vs ngram3 [0.309 0.235 0.383]
+    ngram3 acc 0.584
+    acc vs ngram3 [-0.08  -0.092 -0.069]
+    vs ngram+cache [0.475 0.434 0.52 ]
+    switch which-type vs ngram+cache [0.404 0.339 0.473]
+    ngram+cache acc 0.592
+    acc vs ngram+cache [-0.088 -0.099 -0.078]
+    vs lstm_ens [0.497 0.455 0.543]
+    vs tf_ens [0.468 0.423 0.517]
+    LLM-trigram by position in recording {'1-5': np.float64(1.573), '5-10': np.float64(0.544), '10-20': np.float64(0.291), '20-50': np.float64(0.134), '50-200': np.float64(-0.025)}
+
+zero_m1 +temp
+    n 6787
+    bits [2.392 2.295 2.492]
+    acc 0.504
+    n_sw 2996
+    which_bits 2.824
+    which_acc 0.328
+    vs unigram [-0.195 -0.267 -0.122]
+    vs cache [0.386 0.344 0.433]
+    vs repeat-last [0.235 0.185 0.289]
+    vs ngram2 [0.357 0.308 0.41 ]
+    vs renewal [0.382 0.335 0.433]
+    switch which-type vs renewal [0.217 0.139 0.298]
+    renewal acc 0.575
+    acc vs renewal [-0.071 -0.083 -0.058]
+    vs ngram3 [0.422 0.377 0.471]
+    switch which-type vs ngram3 [0.31  0.235 0.385]
+    ngram3 acc 0.584
+    acc vs ngram3 [-0.08  -0.092 -0.069]
+    vs ngram+cache [0.476 0.434 0.522]
+    switch which-type vs ngram+cache [0.406 0.34  0.475]
+    ngram+cache acc 0.592
+    acc vs ngram+cache [-0.088 -0.099 -0.078]
+    vs lstm_ens [0.498 0.456 0.544]
+    vs tf_ens [0.469 0.424 0.519]
+    LLM-trigram by position in recording {'1-5': np.float64(1.593), '5-10': np.float64(0.542), '10-20': np.float64(0.286), '20-50': np.float64(0.131), '50-200': np.float64(-0.026)}
+
+zero_shuf_m1
+    n 6787
+    bits [2.651 2.553 2.748]
+    acc 0.415
+    n_sw 4249
+    which_bits 2.728
+    which_acc 0.361
+    vs unigram [ 0.058 -0.013  0.126]
+    vs cache [0.435 0.394 0.481]
+    vs repeat-last [0.146 0.089 0.202]
+    vs ngram2 [0.183 0.127 0.238]
+    vs renewal [0.202 0.149 0.256]
+    switch which-type vs renewal [0.155 0.089 0.224]
+    renewal acc 0.417
+    acc vs renewal [-0.002 -0.017  0.014]
+    vs ngram3 [0.218 0.163 0.273]
+    switch which-type vs ngram3 [0.187 0.121 0.256]
+    ngram3 acc 0.429
+    acc vs ngram3 [-0.014 -0.03   0.002]
+    vs ngram+cache [0.444 0.404 0.49 ]
+    switch which-type vs ngram+cache [0.457 0.405 0.516]
+    ngram+cache acc 0.491
+    acc vs ngram+cache [-0.076 -0.087 -0.067]
+    vs lstm_ens [0.423 0.377 0.473]
+    vs tf_ens [0.41  0.364 0.46 ]
+    LLM-trigram by position in recording {'1-5': np.float64(1.454), '5-10': np.float64(0.38), '10-20': np.float64(0.028), '20-50': np.float64(-0.106), '50-200': np.float64(-0.156)}
+
+zero_shuf_m1 +temp
+    n 6787
+    bits [2.65  2.552 2.748]
+    acc 0.415
+    n_sw 4249
+    which_bits 2.728
+    which_acc 0.361
+    vs unigram [ 0.057 -0.015  0.126]
+    vs cache [0.434 0.393 0.483]
+    vs repeat-last [0.145 0.088 0.203]
+    vs ngram2 [0.182 0.126 0.239]
+    vs renewal [0.201 0.147 0.257]
+    switch which-type vs renewal [0.155 0.087 0.225]
+    renewal acc 0.417
+    acc vs renewal [-0.002 -0.017  0.014]
+    vs ngram3 [0.217 0.162 0.273]
+    switch which-type vs ngram3 [0.186 0.119 0.257]
+    ngram3 acc 0.429
+    acc vs ngram3 [-0.014 -0.03   0.002]
+    vs ngram+cache [0.443 0.403 0.49 ]
+    switch which-type vs ngram+cache [0.456 0.403 0.517]
+    ngram+cache acc 0.491
+    acc vs ngram+cache [-0.076 -0.087 -0.067]
+    vs lstm_ens [0.423 0.375 0.474]
+    vs tf_ens [0.41  0.363 0.461]
+    LLM-trigram by position in recording {'1-5': np.float64(1.508), '5-10': np.float64(0.377), '10-20': np.float64(0.014), '20-50': np.float64(-0.117), '50-200': np.float64(-0.157)}
+mapping 1 - mapping 2 bits [-0.006 -0.015  0.003] same top guess 0.931
+mean of two mappings vs ngram3 [-0.069 -0.087 -0.054]
+mean of two mappings vs ngram+cache [-0.016 -0.029 -0.005]
+mean of two mappings vs tf_ens [-0.023 -0.039 -0.008]
+mean of two mappings vs lstm_ens [ 0.006 -0.005  0.016]
+50/50 mix LLM+ ngram+cache minus ngram+cache [-0.025 -0.033 -0.019]
+50/50 mix LLM+ lstm_ens minus lstm_ens [-0.013 -0.02  -0.008]

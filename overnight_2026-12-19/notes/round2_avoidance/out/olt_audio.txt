@@ -1,0 +1,78 @@
+files 287 events 2428 bursts 1565 whistle labels 3457
+commonest gaps [(np.float64(2.0), 105), (np.float64(2.2), 62), (np.float64(2.4), 62), (np.float64(2.1), 60), (np.float64(2.3), 59), (np.float64(3.7), 37), (np.float64(2.6), 34), (np.float64(4.1), 31)]
+top files by bursts {'20211120_153144_192': 86, '20211120_153644_192': 77, '20211120_152643_192': 59, '20211120_155146_192': 53, '20211120_154145_192': 43, '20211120_155647_192': 41, '20211121_074338_192': 36, '20211120_162650_192': 33}
+planted found: inside 0.425 outside 0.449 pairs 6563
+ins    0.0    1.0
+lv               
+0.6  0.246  0.227
+1.0  0.676  0.644
+2.0  0.424  0.403
+coverage labels 0.0246 ridge 0.0175
+ridge whistles labelled W, by overlap with pulse label
+                       mean  size
+under_pulse_label                
+False              0.824556  3380
+True               0.349462   186 
+                      mean  size
+under_det_burst                
+False            0.817470  3446
+True             0.291667   120
+detector bursts with a human pulse label, by whether they overlap a whistle label
+           mean  size
+wl                   
+False  0.127321  1508
+True   0.105263    57
+detector trains with a human pulse label, by whether they overlap a whistle label
+           mean  size
+wl                   
+False  0.183797   827
+True   0.166667    36
+                               set         null  files  events  obs     exp  ratio     lo     hi  null_lo  null_hi      p
+0       det bursts vs labels lag 0  shift60-240    167    1565   50  61.777  0.809  0.553  1.100    0.712    1.311  0.242
+1       det bursts vs labels lag 0      gapperm    167    1565   50  59.899  0.835  0.561  1.105    0.735    1.302  0.280
+2       det bursts vs labels lag 0    local5-30    167    1565   50  53.062  0.942  0.671  1.188    0.754    1.282  0.753
+3       det trains vs labels lag 0  shift60-240    223     863   22  24.651  0.892  0.494  1.359    0.608    1.420  0.674
+4       det trains vs labels lag 0      gapperm    223     863   22  21.592  1.019  0.590  1.524    0.602    1.436  0.997
+5       det trains vs labels lag 0    local5-30    223     863   22  25.652  0.858  0.475  1.285    0.663    1.364  0.525
+6   det bursts vs labels lag -0.06  shift60-240    167    1563   52  61.937  0.840  0.566  1.151    0.710    1.324  0.344
+7   det bursts vs labels lag -0.06      gapperm    167    1563   52  59.640  0.872  0.584  1.189    0.721    1.291  0.432
+8   det bursts vs labels lag -0.06    local5-30    167    1563   52  52.743  0.986  0.690  1.243    0.739    1.270  0.992
+9   det trains vs labels lag -0.06  shift60-240    223     862   21  24.688  0.851  0.480  1.265    0.648    1.377  0.519
+10  det trains vs labels lag -0.06      gapperm    223     862   21  21.477  0.978  0.575  1.473    0.605    1.443  1.000
+11  det trains vs labels lag -0.06    local5-30    223     862   21  25.792  0.814  0.459  1.218    0.659    1.396  0.372
+12    det bursts gap>2.3 vs labels  shift60-240    165    1338   46  52.381  0.878  0.612  1.195    0.687    1.355  0.527
+13    det bursts gap>2.3 vs labels      gapperm    165    1338   46  50.533  0.910  0.633  1.217    0.693    1.326  0.617
+14    det bursts gap>2.3 vs labels    local5-30    165    1338   46  44.991  1.022  0.761  1.285    0.711    1.311  0.921
+15       loud det bursts vs labels  shift60-240    143     782   26  30.264  0.859  0.544  1.188    0.595    1.454  0.588
+16       loud det bursts vs labels      gapperm    143     782   26  28.319  0.918  0.591  1.247    0.636    1.412  0.771
+17       loud det bursts vs labels    local5-30    143     782   26  28.536  0.911  0.611  1.193    0.666    1.367  0.727
+18             human BPS vs labels  shift60-240    105     516   19  16.466  1.154  0.640  1.659    0.547    1.518  0.611
+19             human BPS vs labels      gapperm    105     516   19  17.123  1.110  0.670  1.530    0.526    1.460  0.726
+20             human BPS vs labels    local5-30    105     516   19  21.789  0.872  0.525  1.207    0.643    1.377  0.591
+21              human FB vs labels  shift60-240     67     308    6  12.012  0.500  0.178  0.968    0.416    1.748  0.133
+22              human FB vs labels      gapperm     67     308    6  12.255  0.490  0.177  0.859    0.490    1.632  0.096
+23              human FB vs labels    local5-30     67     308    6  13.045  0.460  0.163  1.002    0.537    1.533  0.046
+24       det bursts vs ridge lag 0  shift60-240    167    1565   96  47.586  2.017  1.585  2.591    0.693    1.324  0.000
+25       det bursts vs ridge lag 0      gapperm    167    1565   96  49.375  1.944  1.526  2.455    0.729    1.276  0.000
+26       det bursts vs ridge lag 0    local5-30    167    1565   96  46.831  2.050  1.642  2.577    0.726    1.303  0.000
+27       det trains vs ridge lag 0  shift60-240    223     863   15  18.900  0.794  0.389  1.266    0.582    1.481  0.438
+28       det trains vs ridge lag 0      gapperm    223     863   15  16.248  0.923  0.464  1.481    0.554    1.477  0.872
+29       det trains vs ridge lag 0    local5-30    223     863   15  18.528  0.810  0.409  1.277    0.594    1.457  0.476
+30   det bursts vs ridge lag -0.06  shift60-240    167    1563  112  47.665  2.350  1.872  2.868    0.713    1.322  0.000
+31   det bursts vs ridge lag -0.06      gapperm    167    1563  112  48.876  2.292  1.852  2.761    0.716    1.289  0.000
+32   det bursts vs ridge lag -0.06    local5-30    167    1563  112  46.740  2.396  1.962  2.934    0.727    1.284  0.000
+33   det trains vs ridge lag -0.06  shift60-240    223     862   15  18.952  0.791  0.431  1.194    0.580    1.477  0.427
+34   det trains vs ridge lag -0.06      gapperm    223     862   15  16.446  0.912  0.530  1.383    0.547    1.459  0.833
+35   det trains vs ridge lag -0.06    local5-30    223     862   15  18.512  0.810  0.459  1.196    0.594    1.458  0.480
+36     det bursts gap>2.3 vs ridge  shift60-240    165    1338   56  40.019  1.399  1.028  1.870    0.675    1.349  0.034
+37     det bursts gap>2.3 vs ridge      gapperm    165    1338   56  40.402  1.386  1.017  1.838    0.693    1.337  0.032
+38     det bursts gap>2.3 vs ridge    local5-30    165    1338   56  39.251  1.427  1.104  1.840    0.688    1.325  0.017
+39        loud det bursts vs ridge  shift60-240    143     782   46  23.243  1.979  1.415  2.701    0.602    1.463  0.000
+40        loud det bursts vs ridge      gapperm    143     782   46  25.094  1.833  1.311  2.409    0.638    1.395  0.001
+41        loud det bursts vs ridge    local5-30    143     782   46  25.419  1.810  1.310  2.352    0.629    1.416  0.001
+42              human BPS vs ridge  shift60-240    105     516    8  11.939  0.670  0.287  1.166    0.503    1.591  0.305
+43              human BPS vs ridge      gapperm    105     516    8  12.920  0.619  0.276  1.044    0.542    1.548  0.178
+44              human BPS vs ridge    local5-30    105     516    8  15.541  0.515  0.215  0.950    0.579    1.480  0.047
+45               human FB vs ridge  shift60-240     67     308   10   8.699  1.150  0.699  1.808    0.345    1.724  0.741
+46               human FB vs ridge      gapperm     67     308   10   9.742  1.026  0.633  1.550    0.411    1.642  1.000
+47               human FB vs ridge    local5-30     67     308   10  10.034  0.997  0.573  1.743    0.399    1.595  1.000

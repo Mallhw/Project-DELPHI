@@ -1,0 +1,230 @@
+== variants (real data, 20000 permutations; BH links)
+primary        global     pairs 3330 cross 1074 | Neo>Dana(89/40) Nana>Yosefa(45/18) Dana>Neo(66/40)
+primary        date       pairs 3330 cross 1074 | Neo>Dana(89/40) Nana>Yosefa(45/18) Dana>Neo(66/40)
+primary        recording  pairs 3330 cross 1074 | Neo>Dana(89/46) Nana>Yosefa(45/22) Dana>Neo(66/46)
+primary        bout       pairs 3330 cross 1074 | Neo>Dana(89/62)
+primary        rec_runs   pairs 3330 cross 1074 | Luna>NSW_1(41/27) Neo>Dana(89/46) Nikita>Luna(82/59) Nana>Yosefa(45/20) Dana>Neo(66/43)
+primary        bout_runs  pairs 3330 cross 1074 | Nana>Yosefa(45/30)
+overlaps kept  global     pairs 3546 cross 1290 | Neo>Dana(91/43) Yosefa>Nana(34/19) Nana>Yosefa(66/19) Dana>Neo(69/43)
+overlaps kept  date       pairs 3546 cross 1290 | Neo>Dana(91/43) Yosefa>Nana(34/19) Nana>Yosefa(66/19) Dana>Neo(69/42)
+overlaps kept  recording  pairs 3546 cross 1290 | Neo>Dana(91/49) Nana>Yosefa(66/25) Dana>Neo(69/49)
+overlaps kept  bout       pairs 3546 cross 1290 | Neo>Dana(91/64) Nana>Yosefa(66/47)
+overlaps kept  rec_runs   pairs 3546 cross 1290 | Luna>Nikita(98/74) Luna>NSW_1(55/33) Neo>Dana(91/49) Nana>Yosefa(66/26) Dana>Neo(69/46)
+overlaps kept  bout_runs  pairs 3546 cross 1290 | Nana>Yosefa(66/47)
+gap<=2         global     pairs 2274 cross 727 | Neo>Dana(70/28) Nana>Yosefa(39/12)
+gap<=2         date       pairs 2274 cross 727 | Neo>Dana(70/26) Nana>Yosefa(39/12) Dana>Neo(43/26)
+gap<=2         recording  pairs 2274 cross 727 | Neo>Dana(70/28) Nana>Yosefa(39/17) Dana>Neo(43/28)
+gap<=2         bout       pairs 2274 cross 727 | Neo>Dana(70/38)
+gap<=2         rec_runs   pairs 2274 cross 727 | Neo>Dana(70/34) Nana>Yosefa(39/15) Dana>Neo(43/26)
+gap<=2         bout_runs  pairs 2274 cross 727 | Nana>Yosefa(39/26)
+gap<=5         global     pairs 3353 cross 1078 | Neo>Dana(89/41) Nana>Yosefa(45/18) Dana>Neo(66/41)
+gap<=5         date       pairs 3353 cross 1078 | Neo>Dana(89/40) Nana>Yosefa(45/18) Dana>Neo(66/40)
+gap<=5         recording  pairs 3353 cross 1078 | Neo>Dana(89/47) Nana>Yosefa(45/22) Dana>Neo(66/47)
+gap<=5         bout       pairs 3353 cross 1078 | Neo>Dana(89/62)
+gap<=5         rec_runs   pairs 3353 cross 1078 | Luna>NSW_1(42/27) Neo>Dana(89/46) Nikita>Luna(81/59) Nana>Yosefa(45/20) Dana>Neo(66/43)
+gap<=5         bout_runs  pairs 3353 cross 1078 | Nana>Yosefa(45/30)
+gap<=10        global     pairs 4075 cross 1321 | Neo>Dana(102/49) Nana>Yosefa(49/22) Dana>Neo(81/49)
+gap<=10        date       pairs 4075 cross 1321 | Neo>Dana(102/52) Nana>Yosefa(49/21) Dana>Neo(81/52)
+gap<=10        recording  pairs 4075 cross 1321 | Neo>Dana(102/61) Nana>Yosefa(49/26) Dana>Neo(81/61)
+gap<=10        bout       pairs 4075 cross 1321 | Neo>Dana(102/79)
+gap<=10        rec_runs   pairs 4075 cross 1321 | Neo>Dana(102/56) Nikita>Luna(94/72) Nana>Yosefa(49/23) Dana>Neo(81/54)
+gap<=10        bout_runs  pairs 4075 cross 1321 | Nana>Yosefa(49/34)
+gap<=30        global     pairs 4985 cross 1725 | Neo>Dana(112/60) Nana>Yosefa(54/26) Dana>Neo(95/60)
+gap<=30        date       pairs 4985 cross 1725 | Neo>Dana(112/64) Nana>Yosefa(54/26) Dana>Neo(95/64)
+gap<=30        recording  pairs 4985 cross 1725 | Neo>Dana(112/77) Nana>Yosefa(54/31)
+gap<=30        bout       pairs 4985 cross 1725 | Neo>Dana(112/95)
+gap<=30        rec_runs   pairs 4985 cross 1725 | Luna>NSW_1(66/46) Neo>Dana(112/67) Nikita>Luna(122/93) Nana>Yosefa(54/29) Dana>Neo(95/64)
+gap<=30        bout_runs  pairs 4985 cross 1725 | Nana>Yosefa(54/40)
+bout gap 5     bout       pairs 3330 cross 1074 | Neo>Dana(89/67)
+bout gap 5     bout_runs  pairs 3330 cross 1074 | 
+bout gap 30    bout       pairs 3330 cross 1074 | Neo>Dana(89/54)
+bout gap 30    bout_runs  pairs 3330 cross 1074 | Neo>Dana(89/75) Nana>Yosefa(45/29)
+          variant       null  links           Neo>Dana          Dana>Neo      Nana>Yosefa      Yosefa>Nana        Nikita>Luna        Luna>Nikita        Luna>NSW_1
+0         primary     global      3    89/40.3 p0.0000   66/40.3 p0.0001  45/17.6 p0.0000  24/17.6 p0.0758   82/127.2 p1.0000   71/127.1 p1.0000   41/84.9 p1.0000
+1         primary       date      3    89/40.2 p0.0000   66/40.1 p0.0000  45/17.6 p0.0000  24/17.5 p0.0708   82/123.4 p1.0000   71/123.5 p1.0000   41/85.9 p1.0000
+2         primary  recording      3    89/46.4 p0.0000   66/46.4 p0.0004  45/22.3 p0.0000  24/22.3 p0.3724   82/127.3 p1.0000   71/127.2 p1.0000   41/72.4 p1.0000
+3         primary       bout      1    89/62.1 p0.0000   66/62.3 p0.2551  45/36.1 p0.0228  24/36.1 p0.9992    82/89.6 p0.9107    71/89.6 p0.9995   41/45.6 p0.8803
+4         primary   rec_runs      5    89/45.6 p0.0000   66/42.6 p0.0000  45/19.8 p0.0000  24/19.7 p0.1521    82/59.3 p0.0002    71/59.0 p0.0314   41/27.3 p0.0025
+5         primary  bout_runs      1    89/79.8 p0.0078   66/77.3 p0.9997  45/30.1 p0.0000  24/34.5 p0.9997    82/78.2 p0.2426    71/70.6 p0.5034   41/37.5 p0.1465
+6   overlaps kept     global      4    91/42.9 p0.0000   69/42.9 p0.0001  66/18.7 p0.0000  34/18.8 p0.0005   92/135.4 p1.0000   98/135.4 p1.0000   55/90.5 p1.0000
+7   overlaps kept       date      4    91/42.5 p0.0000   69/42.5 p0.0000  66/19.1 p0.0000  34/19.1 p0.0005   92/131.8 p1.0000   98/131.9 p0.9999   55/91.4 p1.0000
+8   overlaps kept  recording      3    91/48.7 p0.0000   69/48.8 p0.0005  66/25.4 p0.0000  34/25.4 p0.0295   92/136.7 p1.0000   98/136.5 p1.0000   55/77.1 p0.9995
+9   overlaps kept       bout      2    91/64.0 p0.0000   69/64.1 p0.1873  66/46.5 p0.0000  34/46.5 p0.9983    92/99.1 p0.8954    98/99.2 p0.6073   55/51.1 p0.2153
+10  overlaps kept   rec_runs      5    91/48.9 p0.0000   69/46.3 p0.0000  66/26.3 p0.0000  34/26.0 p0.0345    92/74.6 p0.0043    98/74.1 p0.0002   55/33.1 p0.0000
+11  overlaps kept  bout_runs      1    91/82.1 p0.0131   69/79.6 p0.9987  66/46.7 p0.0000  34/46.0 p0.9996    92/93.3 p0.6508    98/90.7 p0.0743   55/48.0 p0.0211
+12         gap<=2     global      2    70/27.5 p0.0000   43/27.5 p0.0021  39/12.0 p0.0000  16/12.0 p0.1500    54/86.9 p1.0000    48/86.8 p1.0000   29/58.0 p1.0000
+13         gap<=2       date      3    70/25.8 p0.0000   43/25.7 p0.0002  39/12.4 p0.0000  16/12.3 p0.1737    54/85.1 p1.0000    48/85.2 p1.0000   29/60.0 p1.0000
+14         gap<=2  recording      3    70/27.6 p0.0000   43/27.6 p0.0014  39/16.9 p0.0000  16/16.9 p0.6503    54/88.7 p1.0000    48/88.6 p1.0000   29/51.7 p1.0000
+15         gap<=2       bout      1    70/38.2 p0.0000   43/38.3 p0.1720  39/28.1 p0.0044  16/28.0 p0.9998    54/62.0 p0.9347    48/62.0 p0.9963   29/35.2 p0.9458
+16         gap<=2   rec_runs      3    70/33.7 p0.0000   43/26.3 p0.0000  39/14.9 p0.0000  16/14.8 p0.3891    54/39.8 p0.0044    48/40.2 p0.0770   29/18.6 p0.0071
+17         gap<=2  bout_runs      1    70/62.0 p0.0103   43/51.5 p0.9979  39/25.9 p0.0000  16/26.4 p1.0000    54/51.8 p0.3422    48/50.8 p0.7841   29/25.7 p0.1481
+18         gap<=5     global      3    89/40.6 p0.0000   66/40.5 p0.0001  45/17.7 p0.0000  24/17.7 p0.0810   81/128.1 p1.0000   71/128.0 p1.0000   42/85.5 p1.0000
+19         gap<=5       date      3    89/40.4 p0.0000   66/40.3 p0.0000  45/17.8 p0.0000  24/17.7 p0.0767   81/123.8 p1.0000   71/123.9 p1.0000   42/86.7 p1.0000
+20         gap<=5  recording      3    89/46.6 p0.0000   66/46.6 p0.0006  45/22.4 p0.0000  24/22.4 p0.3826   81/127.1 p1.0000   71/126.9 p1.0000   42/72.9 p1.0000
+21         gap<=5       bout      1    89/62.1 p0.0000   66/62.3 p0.2551  45/35.8 p0.0198  24/35.8 p0.9987    81/89.2 p0.9274    71/89.2 p0.9994   42/46.3 p0.8658
+22         gap<=5   rec_runs      5    89/45.9 p0.0000   66/42.9 p0.0000  45/19.8 p0.0000  24/19.7 p0.1536    81/59.0 p0.0002    71/58.9 p0.0296   42/27.4 p0.0015
+23         gap<=5  bout_runs      1    89/79.8 p0.0078   66/77.3 p0.9997  45/30.4 p0.0000  24/34.5 p0.9997    81/77.6 p0.2671    71/71.1 p0.5405   42/38.1 p0.1214
+24        gap<=10     global      3   102/49.3 p0.0000   81/49.3 p0.0000  49/21.5 p0.0000  29/21.5 p0.0620   94/155.7 p1.0000   90/155.6 p1.0000  48/104.0 p1.0000
+25        gap<=10       date      3   102/51.8 p0.0000   81/51.7 p0.0000  49/21.1 p0.0000  29/21.1 p0.0440   94/149.4 p1.0000   90/149.5 p1.0000  48/103.1 p1.0000
+26        gap<=10  recording      3   102/61.3 p0.0000   81/61.3 p0.0009  49/26.0 p0.0000  29/26.0 p0.2765   94/151.6 p1.0000   90/151.6 p1.0000   48/86.3 p1.0000
+27        gap<=10       bout      1   102/78.8 p0.0000   81/78.9 p0.3709  49/40.4 p0.0293  29/40.4 p0.9982   94/107.8 p0.9903   90/107.9 p0.9988   48/52.5 p0.8744
+28        gap<=10   rec_runs      4   102/56.2 p0.0000   81/53.7 p0.0000  49/23.1 p0.0000  29/23.0 p0.0983    94/72.1 p0.0007    90/72.3 p0.0046   48/33.8 p0.0033
+29        gap<=10  bout_runs      1   102/92.8 p0.0086   81/92.8 p0.9998  49/33.9 p0.0000  29/39.1 p0.9993    94/92.9 p0.4541    90/88.0 p0.3876   48/44.0 p0.1304
+30        gap<=30     global      3   112/60.3 p0.0000   95/60.3 p0.0000  54/26.3 p0.0000  36/26.4 p0.0329  122/190.4 p1.0000  111/190.3 p1.0000  66/127.2 p1.0000
+31        gap<=30       date      3   112/64.2 p0.0000   95/64.1 p0.0000  54/25.7 p0.0000  36/25.7 p0.0186  122/181.5 p1.0000  111/181.6 p1.0000  66/125.9 p1.0000
+32        gap<=30  recording      2   112/77.4 p0.0000   95/77.4 p0.0033  54/31.0 p0.0000  36/31.0 p0.1704  122/183.5 p1.0000  111/183.4 p1.0000  66/106.3 p1.0000
+33        gap<=30       bout      1   112/94.8 p0.0000   95/91.2 p0.2193  54/46.2 p0.0486  36/45.2 p0.9889  122/138.7 p0.9977  111/131.2 p0.9998   66/75.0 p0.9840
+34        gap<=30   rec_runs      5   112/67.2 p0.0000   95/64.4 p0.0000  54/28.8 p0.0000  36/29.8 p0.1071   122/93.4 p0.0001   111/94.6 p0.0128   66/46.3 p0.0002
+35        gap<=30  bout_runs      1  112/106.2 p0.0528  95/105.0 p0.9995  54/39.7 p0.0000  36/44.5 p0.9957  122/121.1 p0.4704  111/110.9 p0.5319   66/65.7 p0.5224
+36     bout gap 5       bout      1    89/66.7 p0.0000   66/66.8 p0.6037  45/37.4 p0.0448  24/37.4 p0.9997    82/81.1 p0.4695    71/82.6 p0.9856   41/42.0 p0.6458
+37     bout gap 5  bout_runs      0    89/77.8 p0.0039   66/77.8 p0.9988  45/32.8 p0.0007  24/33.8 p0.9980    82/77.9 p0.2155    71/74.0 p0.7740   41/37.1 p0.1109
+38    bout gap 30       bout      1    89/54.4 p0.0000   66/54.3 p0.0147  45/34.3 p0.0092  24/34.2 p0.9949   82/105.3 p0.9996   71/105.2 p1.0000   41/56.5 p0.9991
+39    bout gap 30  bout_runs      2    89/75.3 p0.0001   66/68.1 p0.7671  45/29.0 p0.0001  24/31.3 p0.9938    82/74.9 p0.0967    71/74.7 p0.7997   41/33.5 p0.0279
+
+== short-gap check: drop transitions with gap below x (run-keeping within recording)
+0 Luna>NSW_1(41/27) Neo>Dana(89/46) Nikita>Luna(82/59) Nana>Yosefa(45/20) Dana>Neo(66/43) | N>Y 45 19.8 p 0.0 | N>D 89 45.6 0.0 | D>N 66 42.5 0.0
+0.1 Luna>NSW_1(41/26) Neo>Dana(89/45) Nikita>Luna(82/56) Nana>Yosefa(39/18) Dana>Neo(65/42) | N>Y 39 18.0 p 0.0 | N>D 89 45.2 0.0 | D>N 65 42.0 0.0
+0.25 Neo>Dana(88/44) Nikita>Luna(79/52) Nana>Yosefa(32/17) Dana>Neo(62/39) | N>Y 32 17.0 p 0.0002 | N>D 88 43.6 0.0 | D>N 62 39.4 0.0
+0.5 Neo>Dana(88/42) Nikita>Luna(66/47) Dana>Neo(58/37) | N>Y 19 13.6 p 0.1374 | N>D 88 42.4 0.0 | D>N 58 37.2 0.0
+1.0 Neo>Dana(63/32) Nikita>Luna(53/34) Dana>Neo(42/28) | N>Y 9 8.1 p 0.4235 | N>D 63 32.2 0.0 | D>N 42 27.7 0.0004
+Neo Dana n 89 median gap 1.28 share<.25 0.01 recs 44 dates 32 max one rec 6
+Dana Neo n 66 median gap 1.23 share<.25 0.06 recs 39 dates 28 max one rec 4
+Nana Yosefa n 45 median gap 0.44 share<.25 0.29 recs 33 dates 25 max one rec 6
+Yosefa Nana n 24 median gap 0.77 share<.25 0.12 recs 16 dates 14 max one rec 7
+Nikita Luna n 82 median gap 1.33 share<.25 0.04 recs 47 dates 34 max one rec 9
+Luna Nikita n 71 median gap 0.98 share<.25 0.2 recs 46 dates 34 max one rec 6
+Luna NSW_1 n 41 median gap 1.23 share<.25 0.15 recs 31 dates 27 max one rec 3
+
+== merge confusable types
+Nana/Yosefa/Shy as one: Neo>Dana(89/48) Nikita>Luna(82/61) Dana>Neo(66/45)
+also Luna/Nikita as one: Luna>NSW_1(59/43) Neo>Dana(89/50) Dana>Neo(66/46)
+
+== direction, sign-flip by recording
+39 tests
+           pair  ab  ba   share      lo      hi       p  p_date       q
+13     Neo-Dana  89  66  0.5742  0.5263  0.6200  0.0063  0.0133  0.1804
+29  Yosefa-Nana  24  45  0.3478  0.2200  0.4598  0.0092  0.0241  0.1804
+5     Luna-Dana  15  28  0.3488  0.2326  0.4717  0.0337  0.0279  0.4387
+10    Neo-NSW_1   5  12  0.2941  0.0833  0.5000  0.1245  0.1172  1.0000
+3   Luna-Yosefa  27  37  0.4219  0.3167  0.5217  0.1607  0.1800  1.0000
+4     Luna-Nana  17  10  0.6296  0.4687  0.7857  0.1901  0.2385  1.0000
+1   Luna-Nikita  71  82  0.4641  0.4094  0.5288  0.3089  0.2853  1.0000
+11   Neo-Yosefa  29  36  0.4462  0.3457  0.5342  0.3183  0.3295  1.0000
+
+== bootstrap ratio, leave-one-date-out
+         null         link  obs     exp  ratio  rec_lo  rec_hi  date_lo  date_hi  lodo_min  lodo_max
+0   recording     Neo>Dana   89   46.47   1.92    1.58    2.26     1.51     2.27      1.83      2.01
+1   recording     Dana>Neo   66   46.43   1.42    1.13    1.73     1.09     1.76      1.35      1.51
+2   recording  Nana>Yosefa   45   22.35   2.01    1.24    3.35     1.22     3.30      1.88      2.77
+3   recording  Yosefa>Nana   24   22.28   1.08    0.72    1.58     0.72     1.65      1.00      1.15
+4   recording  Nikita>Luna   82  127.27   0.64    0.49    0.79     0.48     0.81      0.60      0.67
+5   recording  Luna>Nikita   71  127.37   0.56    0.44    0.69     0.44     0.68      0.53      0.57
+6   recording   Luna>NSW_1   41   72.21   0.57    0.41    0.74     0.42     0.74      0.53      0.59
+7        bout     Neo>Dana   89   62.12   1.43    1.27    1.58     1.25     1.58      1.38      1.46
+8        bout     Dana>Neo   66   62.24   1.06    0.90    1.22     0.89     1.23      1.04      1.09
+9        bout  Nana>Yosefa   45   36.10   1.25    0.95    1.61     0.94     1.58      1.20      1.43
+10       bout  Yosefa>Nana   24   36.10   0.66    0.43    0.87     0.41     0.89      0.60      0.73
+11       bout  Nikita>Luna   82   89.47   0.92    0.75    1.08     0.74     1.09      0.87      0.95
+12       bout  Luna>Nikita   71   89.44   0.79    0.65    0.96     0.67     0.94      0.77      0.83
+13       bout   Luna>NSW_1   41   45.64   0.90    0.67    1.16     0.67     1.15      0.85      0.95
+14   rec_runs     Neo>Dana   89   45.59   1.95    1.62    2.34     1.60     2.32      1.86      2.03
+15   rec_runs     Dana>Neo   66   42.53   1.55    1.28    1.90     1.28     1.88      1.49      1.61
+16   rec_runs  Nana>Yosefa   45   19.84   2.27    1.52    3.41     1.49     3.36      2.09      2.86
+17   rec_runs  Yosefa>Nana   24   19.75   1.22    0.78    1.67     0.77     1.73      1.13      1.28
+18   rec_runs  Nikita>Luna   82   59.15   1.39    1.15    1.61     1.16     1.59      1.34      1.42
+19   rec_runs  Luna>Nikita   71   59.12   1.20    1.00    1.43     1.02     1.42      1.17      1.23
+20   rec_runs   Luna>NSW_1   41   27.24   1.51    1.12    1.91     1.12     1.93      1.41      1.55
+21  bout_runs     Neo>Dana   89   79.76   1.12    1.02    1.21     1.02     1.20      1.09      1.15
+22  bout_runs     Dana>Neo   66   77.38   0.85    0.76    0.94     0.76     0.95      0.83      0.88
+23  bout_runs  Nana>Yosefa   45   30.10   1.49    1.26    1.77     1.27     1.73      1.42      1.54
+24  bout_runs  Yosefa>Nana   24   34.46   0.70    0.47    0.88     0.45     0.90      0.63      0.74
+25  bout_runs  Nikita>Luna   82   78.20   1.05    0.92    1.17     0.93     1.15      1.03      1.07
+26  bout_runs  Luna>Nikita   71   70.56   1.01    0.90    1.14     0.91     1.13      0.99      1.03
+27  bout_runs   Luna>NSW_1   41   37.57   1.09    0.93    1.25     0.93     1.26      1.04      1.12
+
+== leave one date out, full re-test (rec_runs, BH over 90)
+of 72 {'Luna>NSW_1': 38, 'Neo>Dana': 72, 'Nikita>Luna': 72, 'Nana>Yosefa': 72, 'Dana>Neo': 72}
+
+== alternate-date split
+         null  disc    n  rep  d_Neo>Dana  d_Dana>Neo  d_Nana>Yosefa  d_Yosefa>Nana  d_Nikita>Luna  d_Luna>Nikita  d_Luna>NSW_1  r_Neo>Dana  r_Dana>Neo  r_Nana>Yosefa  r_Yosefa>Nana  r_Nikita>Luna  r_Luna>Nikita  r_Luna>NSW_1
+8    rec_runs   0.0  4.0  3.0         1.0         1.0            1.0            0.0            1.0            0.0           0.0         1.0         1.0            1.0            0.0            0.0            0.0           0.0
+9    rec_runs   1.0  2.0  2.0         1.0         0.0            1.0            0.0            0.0            0.0           0.0         1.0         0.0            1.0            0.0            0.0            0.0           0.0
+10  recording   0.0  3.0  2.0         1.0         1.0            1.0            0.0            0.0            0.0           0.0         1.0         0.0            1.0            0.0            0.0            0.0           0.0
+11  recording   1.0  1.0  1.0         1.0         0.0            0.0            0.0            0.0            0.0           0.0         1.0         0.0            0.0            0.0            0.0            0.0           0.0
+
+== 200 random date splits, means
+null           rec_runs  recording
+n                 2.920      1.702
+rep               2.338      1.362
+d_Neo>Dana        0.985      0.895
+d_Dana>Neo        0.668      0.215
+d_Nana>Yosefa     0.842      0.592
+d_Yosefa>Nana     0.000      0.000
+d_Nikita>Luna     0.300      0.000
+d_Luna>Nikita     0.015      0.000
+d_Luna>NSW_1      0.095      0.000
+r_Neo>Dana        0.982      0.872
+r_Dana>Neo        0.552      0.000
+r_Nana>Yosefa     0.800      0.490
+r_Yosefa>Nana     0.000      0.000
+r_Nikita>Luna     0.002      0.000
+r_Luna>Nikita     0.000      0.000
+r_Luna>NSW_1      0.000      0.000
+
+== noise added to real labels: share declared, then mean ratio
+e              0.05  0.10  0.20
+n              4.89  5.05  4.94
+Neo>Dana       1.00  1.00  1.00
+Dana>Neo       0.99  0.95  0.71
+Nana>Yosefa    1.00  1.00  0.97
+Yosefa>Nana    0.01  0.10  0.17
+Nikita>Luna    1.00  1.00  1.00
+Luna>Nikita    0.75  0.94  0.98
+Luna>NSW_1     0.14  0.02  0.03
+r_Neo>Dana     1.95  1.96  1.86
+r_Dana>Neo     1.54  1.52  1.48
+r_Nana>Yosefa  2.19  2.11  1.97
+r_Yosefa>Nana  1.28  1.36  1.40
+r_Nikita>Luna  1.43  1.43  1.40
+r_Luna>Nikita  1.30  1.33  1.32
+r_Luna>NSW_1   1.36  1.25  1.14
+
+== confusion in a no-interaction world
+                   n    ny    yn  other    o_ny    o_yn   r_ny
+null      e                                                   
+bout_runs 0.00  0.04  0.02  0.00   0.02   21.73   20.77  1.008
+          0.05  0.07  0.03  0.01   0.03   40.93   40.48  1.098
+          0.10  0.26  0.06  0.05   0.15   58.47   57.00  1.144
+          0.20  0.80  0.15  0.15   0.50   86.72   84.98  1.165
+          0.30  1.42  0.29  0.22   0.91  105.95  105.23  1.167
+rec_runs  0.00  0.01  0.00  0.00   0.01   21.73   20.77  1.024
+          0.05  1.74  0.37  0.39   0.98   40.93   40.48  1.472
+          0.10  4.13  0.93  0.87   2.33   58.47   57.00  1.709
+          0.20  5.19  1.00  1.00   3.19   86.72   84.98  1.910
+          0.30  5.92  1.00  1.00   3.92  105.95  105.23  1.963
+recording 0.00  0.00  0.00  0.00   0.00   21.73   20.77  0.543
+          0.05  0.00  0.00  0.00   0.00   40.93   40.48  0.898
+          0.10  0.09  0.04  0.04   0.01   58.47   57.00  1.162
+          0.20  3.04  0.81  0.73   1.50   86.72   84.98  1.492
+          0.30  4.88  1.00  1.00   2.88  105.95  105.23  1.667
+       max  <lambda_0>
+e                     
+0.00  15.0      11.525
+0.05  16.0      14.525
+0.10  19.0      16.525
+0.20  32.0      25.100
+0.30  26.0      24.000
+
+== power
+                   hit                                           ratio                                               obs                                              others                                         
+null              bout bout_runs  date global rec_runs recording  bout bout_runs  date global rec_runs recording    bout bout_runs    date  global rec_runs recording   bout bout_runs date global rec_runs recording
+pair        mult                                                                                                                                                                                                     
+Luna>Neo    1.5   0.00      0.15  0.00   0.00     0.17       0.0  0.96      1.23  0.49   0.43     1.30      0.62   69.67     69.67   69.67   69.67    69.67     69.67   0.00      0.00  0.0    0.0     0.00       0.0
+            2.0   0.02      0.57  0.00   0.00     0.82       0.0  1.08      1.33  0.58   0.51     1.52      0.73   81.53     81.53   81.53   81.53    81.53     81.53   0.03      0.02  0.0    0.0     0.02       0.0
+            3.0   0.55      0.98  0.00   0.00     1.00       0.0  1.29      1.55  0.74   0.65     1.93      0.94  103.45    103.45  103.45  103.45   103.45    103.45   0.00      0.05  0.0    0.0     0.03       0.0
+Nana>Yosefa 1.5   0.00      0.03  0.00   0.00     0.05       0.0  0.89      1.15  0.77   0.68     1.29      0.66   25.67     25.67   25.67   25.67    25.67     25.67   0.00      0.00  0.0    0.0     0.02       0.0
+            2.0   0.00      0.10  0.00   0.00     0.20       0.0  1.02      1.30  0.89   0.78     1.54      0.77   30.58     30.58   30.58   30.58    30.58     30.58   0.00      0.02  0.0    0.0     0.02       0.0
+            3.0   0.03      0.60  0.02   0.00     0.82       0.0  1.22      1.52  1.17   1.03     1.97      1.03   39.12     39.12   39.12   39.12    39.12     39.12   0.02      0.03  0.0    0.0     0.03       0.0
+Neo>Dana    1.5   0.10      0.07  0.00   0.00     0.08       0.0  1.22      1.17  1.08   1.09     1.20      1.00   54.60     54.60   54.60   54.60    54.60     54.60   0.00      0.05  0.0    0.0     0.08       0.0
+            2.0   0.28      0.32  0.02   0.02     0.32       0.0  1.30      1.24  1.16   1.17     1.32      1.08   60.40     60.40   60.40   60.40    60.40     60.40   0.00      0.03  0.0    0.0     0.00       0.0
+            3.0   0.87      0.83  0.40   0.40     0.97       0.3  1.49      1.38  1.44   1.47     1.58      1.34   71.87     71.87   71.87   71.87    71.87     71.87   0.00      0.02  0.0    0.0     0.05       0.0

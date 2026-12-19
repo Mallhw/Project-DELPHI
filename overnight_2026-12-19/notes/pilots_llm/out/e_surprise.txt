@@ -1,0 +1,149 @@
+
+TYPE SEQUENCES: surprise -> type switch  (n=6787, positives=2996)
+   unigram                            AUC 0.672 [0.652,0.691]
+   bigram                             AUC 0.987 [0.984,0.990]
+   renewal                            AUC 0.985 [0.982,0.988]
+   trigram                            AUC 0.973 [0.967,0.978]
+   lstm (3-seed mean)                 AUC 0.954 [0.948,0.959]
+   transformer (3-seed mean)          AUC 0.953 [0.946,0.960]
+   transformer minus bigram           AUC 0.531 [0.514,0.550]
+
+surprise -> silence before whistle > 1 s  (n=6787, positives=4996)
+   unigram                            AUC 0.509 [0.486,0.530]
+   bigram                             AUC 0.530 [0.509,0.550]
+   renewal                            AUC 0.538 [0.518,0.558]
+   trigram                            AUC 0.543 [0.523,0.562]
+   lstm (3-seed mean)                 AUC 0.539 [0.520,0.557]
+   transformer (3-seed mean)          AUC 0.536 [0.516,0.555]
+   transformer minus bigram           AUC 0.533 [0.519,0.548]
+
+  same, split by switch/repeat (removes the switch effect)  (n=6787, positives=4996)
+   unigram                            AUC 0.503 [0.481,0.526]
+   bigram                             AUC 0.477 [0.457,0.496]
+   renewal                            AUC 0.493 [0.474,0.512]
+   trigram                            AUC 0.506 [0.486,0.525]
+   lstm (3-seed mean)                 AUC 0.502 [0.486,0.518]
+   transformer (3-seed mean)          AUC 0.495 [0.476,0.513]
+   transformer minus bigram           AUC 0.526 [0.510,0.543]
+
+  same, within previous-type x next-type pairs  (n=6787, positives=4996)
+   unigram                            AUC 0.514 [0.486,0.542]
+   bigram                             AUC 0.515 [0.488,0.546]
+   renewal                            AUC 0.490 [0.468,0.513]
+   trigram                            AUC 0.496 [0.471,0.524]
+   lstm (3-seed mean)                 AUC 0.496 [0.471,0.522]
+   transformer (3-seed mean)          AUC 0.485 [0.462,0.507]
+   transformer minus bigram           AUC 0.485 [0.461,0.506]
+
+surprise -> silence before whistle > 10 s  (n=6787, positives=2496)
+   unigram                            AUC 0.548 [0.528,0.566]
+   bigram                             AUC 0.626 [0.611,0.644]
+   renewal                            AUC 0.632 [0.615,0.649]
+   trigram                            AUC 0.640 [0.624,0.657]
+   lstm (3-seed mean)                 AUC 0.641 [0.623,0.658]
+   transformer (3-seed mean)          AUC 0.639 [0.622,0.657]
+   transformer minus bigram           AUC 0.567 [0.555,0.580]
+
+  same, split by switch/repeat (removes the switch effect)  (n=6787, positives=2496)
+   unigram                            AUC 0.514 [0.495,0.531]
+   bigram                             AUC 0.529 [0.512,0.544]
+   renewal                            AUC 0.541 [0.525,0.557]
+   trigram                            AUC 0.557 [0.542,0.572]
+   lstm (3-seed mean)                 AUC 0.560 [0.544,0.577]
+   transformer (3-seed mean)          AUC 0.554 [0.539,0.570]
+   transformer minus bigram           AUC 0.549 [0.536,0.562]
+
+  same, within previous-type x next-type pairs  (n=6787, positives=2496)
+   unigram                            AUC 0.500 [0.473,0.530]
+   bigram                             AUC 0.502 [0.471,0.534]
+   renewal                            AUC 0.515 [0.493,0.538]
+   trigram                            AUC 0.521 [0.497,0.542]
+   lstm (3-seed mean)                 AUC 0.519 [0.492,0.547]
+   transformer (3-seed mean)          AUC 0.510 [0.486,0.534]
+   transformer minus bigram           AUC 0.511 [0.484,0.538]
+burst share by type {'NSW_1': 0.5, 'NSW_2': 0.04, 'NSW_3': 0.07, 'SW_Dana': 0.04, 'SW_Luna': 0.08, 'SW_Nana': 0.04, 'SW_Neo': 0.02, 'SW_Nikita': 0.09, 'SW_Shy': 0.07, 'SW_Yosefa': 0.07}
+
+surprise -> burst on this whistle, within type  (n=6787, positives=629)
+   unigram                            AUC 0.529 [0.469,0.591]
+   bigram                             AUC 0.539 [0.508,0.571]
+   renewal                            AUC 0.527 [0.490,0.564]
+   trigram                            AUC 0.534 [0.498,0.571]
+   lstm (3-seed mean)                 AUC 0.516 [0.474,0.562]
+   transformer (3-seed mean)          AUC 0.520 [0.477,0.565]
+   transformer minus bigram           AUC 0.498 [0.446,0.550]
+
+  NSW_1 only  (n=527, positives=266)
+   unigram                            AUC 0.547 [0.481,0.612]
+   bigram                             AUC 0.441 [0.384,0.494]
+   renewal                            AUC 0.430 [0.370,0.488]
+   trigram                            AUC 0.439 [0.377,0.513]
+   lstm (3-seed mean)                 AUC 0.442 [0.380,0.509]
+   transformer (3-seed mean)          AUC 0.427 [0.361,0.496]
+   transformer minus bigram           AUC 0.468 [0.411,0.532]
+
+  NSW_1 only, split by switch/repeat  (n=527, positives=266)
+   unigram                            AUC 0.543 [0.481,0.605]
+   bigram                             AUC 0.493 [0.438,0.552]
+   renewal                            AUC 0.471 [0.420,0.524]
+   trigram                            AUC 0.489 [0.425,0.559]
+   lstm (3-seed mean)                 AUC 0.495 [0.430,0.564]
+   transformer (3-seed mean)          AUC 0.467 [0.397,0.536]
+   transformer minus bigram           AUC 0.465 [0.390,0.536]
+
+previous whistle had a burst -> surprise of THIS whistle, within previous type  (n=6787, positives=641)
+   unigram                            AUC 0.531 [0.485,0.576]
+   bigram                             AUC 0.523 [0.482,0.561]
+   renewal                            AUC 0.527 [0.495,0.558]
+   trigram                            AUC 0.523 [0.494,0.554]
+   lstm (3-seed mean)                 AUC 0.512 [0.480,0.545]
+   transformer (3-seed mean)          AUC 0.517 [0.482,0.550]
+   transformer minus bigram           AUC 0.495 [0.456,0.526]
+
+SHAPE TOKENS, labelled: surprise -> expert type switch  (n=5266, positives=2251)
+   unigram                            AUC 0.588 [0.573,0.605]
+   bigram                             AUC 0.623 [0.608,0.642]
+   GPT fine-tuned                     AUC 0.633 [0.617,0.650]
+   GPT pretrained zero-shot           AUC 0.626 [0.610,0.644]
+   pitch distance to previous (no model) AUC 0.676 [0.655,0.697]
+   GPT minus unigram                  AUC 0.621 [0.604,0.641]
+
+shape tokens, labelled: surprise -> silence >10 s  (n=5266, positives=2125)
+   unigram                            AUC 0.534 [0.518,0.554]
+   bigram                             AUC 0.551 [0.535,0.568]
+   GPT fine-tuned                     AUC 0.574 [0.558,0.591]
+   GPT pretrained zero-shot           AUC 0.572 [0.556,0.589]
+   pitch distance to previous (no model) AUC 0.563 [0.545,0.581]
+   GPT minus unigram                  AUC 0.592 [0.573,0.608]
+
+  same, split by switch/repeat  (n=5266, positives=2125)
+   unigram                            AUC 0.516 [0.499,0.536]
+   bigram                             AUC 0.526 [0.511,0.543]
+   GPT fine-tuned                     AUC 0.549 [0.533,0.565]
+   GPT pretrained zero-shot           AUC 0.547 [0.531,0.561]
+   pitch distance to previous (no model) AUC 0.524 [0.507,0.542]
+   GPT minus unigram                  AUC 0.567 [0.549,0.585]
+
+114 h TEST: surprise -> gap >1.6 s vs shorter, within year  (n=22232, positives=9497)
+   unigram                            AUC 0.542 [0.513,0.591]
+   bigram                             AUC 0.526 [0.513,0.548]
+   GPT                                AUC 0.531 [0.521,0.551]
+   GPT minus unigram                  AUC 0.498 [0.482,0.514]
+   GPT minus bigram                   AUC 0.510 [0.497,0.523]
+
+  same, excluding gaps <0.8 s (detector grid)  (n=15354, positives=9497)
+   unigram                            AUC 0.516 [0.504,0.534]
+   bigram                             AUC 0.517 [0.512,0.535]
+   GPT                                AUC 0.523 [0.518,0.538]
+   GPT minus unigram                  AUC 0.511 [0.503,0.521]
+   GPT minus bigram                   AUC 0.515 [0.499,0.525]
+
+  same, within token repeat/not  (n=15354, positives=9497)
+   unigram                            AUC 0.505 [0.497,0.515]
+   bigram                             AUC 0.504 [0.500,0.511]
+   GPT                                AUC 0.512 [0.507,0.516]
+   GPT minus unigram                  AUC 0.503 [0.494,0.512]
+   GPT minus bigram                   AUC 0.517 [0.502,0.526]
+Spearman GPT surprise vs duration 0.157 | vs extra surprise over unigram -0.226
+Spearman GPT surprise vs voiced fraction 0.023 | vs extra surprise over unigram -0.157
+Spearman GPT surprise vs pieces joined 0.224 | vs extra surprise over unigram -0.146
+Spearman GPT surprise vs gap 0.053 | vs extra surprise over unigram 0.02

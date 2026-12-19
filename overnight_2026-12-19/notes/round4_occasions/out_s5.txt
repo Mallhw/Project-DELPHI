@@ -1,0 +1,207 @@
+/Users/matt/Worker/research/research_notes/OpenWhistle breakthrough methods/round4_occasions/s5_results.py:28: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  t=e.assign(F=e.code=='F',P=e.code=='P',one=e.code=='1',none=e.code=='0',U=e.code=='U').groupby('date')[['F','P','one','none','U']].sum();t['n']=t.sum(1);print(t.to_string());t.to_csv(H+'/by_date.csv')
+/Users/matt/Worker/research/research_notes/OpenWhistle breakthrough methods/round4_occasions/s5_results.py:29: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  t2=e.assign(F=e.code=='F',P=e.code=='P',one=e.code=='1',none=e.code=='0',U=e.code=='U').groupby(['date','rec'])[['F','P','one','none','U']].sum();t2['n']=t2.sum(1);t2.to_csv(H+'/by_recording.csv');print(t2[t2.F>0].F.value_counts().to_dict(),'max per date',t.F.max())
+=== PART 2
+fall_none clear 1/20=5% (1%-24%) | >=1 1/20=5% (1%-24%) [19  0  1]
+fall_one clear 3/20=15% (5%-36%) | >=1 6/20=30% (15%-52%) [14  3  3]
+full clear 54/60=90% (80%-95%) | >=1 59/60=98% (91%-100%) [ 1  5 54]
+pair clear 22/60=37% (26%-49%) | >=1 33/60=55% (42%-67%) [27 11 22]
+falls clear 4/40=10% (4%-23%) >=1 7/40=18% (9%-32%)
+r      0  1   2
+form           
+1-2-  22  2   1
+1-2F   1  8  19
+1V2-   1  1   2
+?      3  0   0
+full not 2: [24, 44, 72, 91, 120, 146]
+non-full rated 2:           kind  form
+8         pair  1-2F
+9     fall_one      
+18        pair  1-2F
+22        pair  1-2F
+27        pair  1-2F
+28        pair  1-2F
+32        pair  1-2F
+34        pair  1-2F
+46        pair  1V2-
+50        pair  1-2F
+62        pair  1-2F
+66    fall_one      
+68        pair  1V2-
+84        pair  1-2F
+89        pair  1-2F
+101       pair  1-2-
+102       pair  1-2F
+103   fall_one      
+104       pair  1-2F
+107       pair  1-2F
+110       pair  1-2F
+114       pair  1-2F
+134  fall_none      
+140       pair  1-2F
+148       pair  1-2F
+154       pair  1-2F
+[[17, 0, 0], [0, 8, 0], [0, 0, 29]] exact 54.0 /54 weighted kappa 1.0
+pool sizes unlabelled pairs
+=== PART 1
+controls 120 on an NSW_1 event 3
+code              0  1  F  P  U
+onNSW type                     
+False NSW_3       2  0  0  0  0
+      SW_Dana    24  2  0  0  1
+      SW_Luna    22  4  0  0  3
+      SW_Nana     7  0  0  0  0
+      SW_Neo     29  1  0  0  0
+      SW_Nikita   8  1  0  0  0
+      SW_Shy      2  0  0  0  0
+      SW_Yosefa   8  0  1  2  0
+True  SW_Luna     0  1  0  0  0
+      SW_Nikita   0  0  1  0  0
+      SW_Yosefa   0  0  1  0  0
+NSW_1 codes {'F': 64, 'P': 36, 'U': 12, '1': 10, '0': 6} | no U: 116
+all
+  full: 64/128 = 50.0% CI 38%-61% | LODO 46.6%-51.6% | equal dates 47.6% | dates with >=1: 29/41, recs 36/62
+  both bursts: 100/128 = 78.1% CI 68%-86% | LODO 76.3%-79.8% | equal dates 74.8% | dates with >=1: 37/41, recs 50/62
+  one: 10/128 = 7.8% CI 3%-14% | LODO 5.7%-8.5% | equal dates 6.3% | dates with >=1: 7/41, recs 8/62
+  none: 6/128 = 4.7% CI 1%-9% | LODO 3.9%-5.1% | equal dates 8.1% | dates with >=1: 6/41, recs 6/62
+  unclear: 12/128 = 9.4% CI 5%-15% | LODO 8.1%-10.2% | equal dates 10.9% | dates with >=1: 11/41, recs 12/62
+no U
+  full: 64/116 = 55.2% CI 43%-66% | LODO 51.9%-56.8% | equal dates 51.0% | dates with >=1: 29/40, recs 36/57
+  both bursts: 100/116 = 86.2% CI 78%-93% | LODO 84.9%-88.3% | equal dates 83.0% | dates with >=1: 37/40, recs 50/57
+  one: 10/116 = 8.6% CI 3%-16% | LODO 6.3%-9.4% | equal dates 8.6% | dates with >=1: 7/40, recs 8/57
+  none: 6/116 = 5.2% CI 2%-10% | LODO 4.3%-5.7% | equal dates 8.4% | dates with >=1: 6/40, recs 6/57
+  unclear: 0/116 = 0.0% CI 0%-0% | LODO 0.0%-0.0% | equal dates 0.0% | dates with >=1: 0/40, recs 0/57
+own
+  full: 60/111 = 54.1% CI 41%-65% | LODO 50.5%-56.1% | equal dates 53.0% | dates with >=1: 28/40, recs 35/58
+  both bursts: 92/111 = 82.9% CI 73%-91% | LODO 81.2%-85.0% | equal dates 80.4% | dates with >=1: 37/40, recs 49/58
+  one: 8/111 = 7.2% CI 2%-14% | LODO 4.7%-7.9% | equal dates 6.1% | dates with >=1: 6/40, recs 6/58
+  none: 2/111 = 1.8% CI 0%-5% | LODO 0.9%-2.0% | equal dates 3.3% | dates with >=1: 2/40, recs 2/58
+  unclear: 9/111 = 8.1% CI 4%-14% | LODO 7.3%-8.9% | equal dates 10.2% | dates with >=1: 9/40, recs 9/58
+neighbour
+  full: 4/17 = 23.5% CI 6%-44% | LODO 18.8%-26.7% | equal dates 23.3% | dates with >=1: 4/15, recs 4/16
+  both bursts: 8/17 = 47.1% CI 25%-71% | LODO 43.8%-53.3% | equal dates 50.0% | dates with >=1: 8/15, recs 8/16
+  one: 2/17 = 11.8% CI 0%-27% | LODO 6.2%-13.3% | equal dates 10.0% | dates with >=1: 2/15, recs 2/16
+  none: 4/17 = 23.5% CI 6%-44% | LODO 18.8%-26.7% | equal dates 23.3% | dates with >=1: 4/15, recs 4/16
+  unclear: 3/17 = 17.6% CI 0%-35% | LODO 12.5%-20.0% | equal dates 16.7% | dates with >=1: 3/15, recs 3/16
+lead>=.75
+  full: 50/96 = 52.1% CI 39%-64% | LODO 48.9%-53.8% | equal dates 48.2% | dates with >=1: 26/40, recs 32/53
+  both bursts: 79/96 = 82.3% CI 73%-90% | LODO 80.7%-84.0% | equal dates 78.2% | dates with >=1: 36/40, recs 44/53
+  one: 4/96 = 4.2% CI 0%-10% | LODO 2.1%-4.5% | equal dates 4.2% | dates with >=1: 3/40, recs 4/53
+  none: 4/96 = 4.2% CI 1%-9% | LODO 3.2%-4.5% | equal dates 5.4% | dates with >=1: 4/40, recs 4/53
+  unclear: 9/96 = 9.4% CI 4%-17% | LODO 7.5%-10.2% | equal dates 12.2% | dates with >=1: 8/40, recs 9/53
+controls excl NSW_1-overlap
+  full: 1/117 = 0.9% CI 0%-3% | LODO 0.0%-0.9% | equal dates 0.3% | dates with >=1: 1/48, recs 1/84
+  both bursts: 3/117 = 2.6% CI 0%-6% | LODO 1.7%-2.8% | equal dates 3.0% | dates with >=1: 3/48, recs 3/84
+  one: 8/117 = 6.8% CI 3%-12% | LODO 5.5%-7.4% | equal dates 5.4% | dates with >=1: 7/48, recs 8/84
+  none: 102/117 = 87.2% CI 81%-92% | LODO 86.1%-88.2% | equal dates 86.9% | dates with >=1: 46/48, recs 75/84
+  unclear: 4/117 = 3.4% CI 1%-7% | LODO 2.6%-3.7% | equal dates 4.7% | dates with >=1: 4/48, recs 4/84
+            F  P  one  none  U   n
+date                              
+2019-11-16  2  2    0     1  1   6
+2019-11-19  0  1    0     0  1   2
+2019-11-20  1  0    0     0  0   1
+2019-11-21  2  3    0     0  0   5
+2019-11-22  2  3    0     0  0   5
+2019-11-23  0  1    0     0  0   1
+2019-11-24  3  1    0     0  0   4
+2019-11-28  1  1    0     0  1   3
+2019-12-05  1  0    0     0  0   1
+2019-12-07  1  1    0     0  0   2
+2019-12-08  1  1    3     0  0   5
+2019-12-09  2  0    0     0  0   2
+2019-12-11  0  2    0     1  0   3
+2019-12-13  3  0    1     0  1   5
+2019-12-14  2  0    0     0  0   2
+2019-12-15  0  0    0     1  0   1
+2019-12-17  6  0    0     0  0   6
+2020-01-01  0  2    0     0  1   3
+2020-01-02  1  0    0     0  0   1
+2020-01-04  0  3    0     0  0   3
+2020-01-05  3  1    0     0  0   4
+2020-01-06  2  0    0     0  0   2
+2020-01-08  1  1    0     1  0   3
+2020-01-09  1  1    0     0  0   2
+2020-01-11  1  0    0     1  0   2
+2020-01-15  1  0    2     0  0   3
+2020-01-16  0  0    0     0  1   1
+2020-01-17  2  0    0     0  1   3
+2020-02-01  1  0    0     0  0   1
+2020-02-04  2  0    1     0  1   4
+2020-02-05  0  1    1     0  2   4
+2020-02-06  0  0    0     1  0   1
+2020-02-08  7  2    1     0  0  10
+2020-02-09  0  2    0     0  1   3
+2020-02-12  1  0    0     0  0   1
+2020-02-14  0  1    0     0  0   1
+2020-02-15  1  1    0     0  0   2
+2020-02-17  0  0    1     0  1   2
+2020-03-02  9  1    0     0  0  10
+2020-03-07  2  4    0     0  0   6
+2020-03-11  2  0    0     0  0   2
+{1: 23, 2: 7, 3: 2, 4: 2, 6: 1, 7: 1} max per date 9
+full dates ['2019-11-16', '2019-11-20', '2019-11-21', '2019-11-22', '2019-11-24', '2019-11-28', '2019-12-05', '2019-12-07', '2019-12-08', '2019-12-09', '2019-12-13', '2019-12-14', '2019-12-17', '2020-01-02', '2020-01-05', '2020-01-06', '2020-01-08', '2020-01-09', '2020-01-11', '2020-01-15', '2020-01-17', '2020-02-01', '2020-02-04', '2020-02-08', '2020-02-12', '2020-02-15', '2020-03-02', '2020-03-07', '2020-03-11'] ISO weeks 14 span 116
+date-level: both burst dates 37 recs 50
+snr/fscore by code         snr  fscore  lead  ownlead
+code                              
+0     11.67   12.98  0.83     0.20
+1     12.46   12.74  0.73     0.70
+F     14.95   14.64  0.94     0.87
+P     13.93   13.74  0.96     0.86
+U     12.21   12.10  0.82     0.77
+auto vs picture
+auto   0   1   F
+code            
+0      6   0   0
+1      4   5   1
+F     26  18  20
+P     22   6   8
+U      5   7   0
+auto all types, eligible:
+auto               0   1   F
+on    type                  
+False NSW_1       63  36  29
+      NSW_2        1   0   0
+      NSW_3        3   0   0
+      SW_Dana     97   2   1
+      SW_Luna    545  38   1
+      SW_Nana     24   0   0
+      SW_Neo     190   3   0
+      SW_Nikita   25   0   1
+      SW_Shy       5   1   0
+      SW_Yosefa   32   2   1
+True  SW_Luna      8   2   1
+      SW_Neo       3   0   0
+      SW_Nikita    1   0   0
+      SW_Shy       1   0   0
+      SW_Yosefa    0   1   0
+=== selection
+elig                False       True 
+dur     count  419.000000  128.000000
+        mean     0.772618    1.233797
+        std      0.217144    0.272931
+        min      0.282000    0.445000
+        50%      0.761000    1.259500
+        max      1.594000    1.820000
+snr     count  419.000000  128.000000
+        mean    13.624487   13.919609
+        std      7.487758    5.273874
+        min    -98.710000   -5.510000
+        50%     14.220000   13.695000
+        max     28.450000   25.550000
+fscore  count  419.000000  128.000000
+        mean    13.030874   13.293671
+        std      2.089219    1.955729
+        min      8.010639    8.043576
+        50%     13.812491   14.126721
+        max     15.000000   15.000000
+ownlead count  419.000000  128.000000
+        mean     0.247244    0.770363
+        std      0.145778    0.286424
+        min     -0.055011   -0.074732
+        50%      0.217708    0.833680
+        max      0.594895    1.344988
+dates with NSW_1 56 recs 115 events 547 dates elig 41 recs elig 62
+elig share by date: median 0.2 top5 dates share of eligible 0.3
+ineligible: auto burst2 seen where >=.25 s lead 67/177=38% (31%-45%) | eligible b2 51/128=40% (32%-49%)
+lead quantiles ineligible [0.08, 0.14, 0.22, 0.36, 0.48]

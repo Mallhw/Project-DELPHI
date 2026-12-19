@@ -1,0 +1,5 @@
+                                  set         null  files  events  obs     exp  ratio     lo     hi  null_lo  null_hi      p
+0  union of human and detected bursts  shift60-240    195    2018   65  74.281  0.875  0.638  1.150    0.754    1.265  0.394
+1  union of human and detected bursts      gapperm    195    2018   65  74.094  0.877  0.653  1.104    0.756    1.269  0.382
+2  union of human and detected bursts    local5-30    195    2018   65  72.649  0.895  0.694  1.106    0.812    1.211  0.341
+planted inside/outside [2792. 2949. 6563. 6565.] 0.9470501289972604 [0.92391514 0.97012961]

@@ -1,0 +1,13 @@
+Dana runs 280
+all single whistles inside another type run | dropped 234 rec_runs [('Neo', 'Dana', 37, np.float64(17.5), np.float64(0.0022)), ('Dana', 'Neo', 19, np.float64(15.3), np.float64(1.0)), ('Nana', 'Yosefa', 36, np.float64(15.5), np.float64(0.0022)), ('Nikita', 'Luna', 49, np.float64(34.0), np.float64(0.084)), ('Luna', 'Nikita', 38, np.float64(34.3), np.float64(1.0))]
+all single whistles inside another type run | dropped 234 bout_runs [('Neo', 'Dana', 37, np.float64(30.2), np.float64(0.6547)), ('Dana', 'Neo', 19, np.float64(28.2), np.float64(1.0)), ('Nana', 'Yosefa', 36, np.float64(23.3), np.float64(0.0045)), ('Nikita', 'Luna', 49, np.float64(47.7), np.float64(1.0)), ('Luna', 'Nikita', 38, np.float64(39.0), np.float64(1.0))]
+only Dana inside Neo or Neo inside Dana | dropped 58 rec_runs [('Neo', 'Dana', 37, np.float64(21.4), np.float64(0.0045)), ('Dana', 'Neo', 19, np.float64(19.1), np.float64(1.0)), ('Nana', 'Yosefa', 45, np.float64(19.8), np.float64(0.0045)), ('Nikita', 'Luna', 82, np.float64(59.0), np.float64(0.006)), ('Luna', 'Nikita', 71, np.float64(58.7), np.float64(0.3298))]
+only Dana inside Neo or Neo inside Dana | dropped 58 bout_runs [('Neo', 'Dana', 37, np.float64(31.9), np.float64(1.0)), ('Dana', 'Neo', 19, np.float64(29.1), np.float64(1.0)), ('Nana', 'Yosefa', 45, np.float64(30.2), np.float64(0.0045)), ('Nikita', 'Luna', 82, np.float64(78.2), np.float64(1.0)), ('Luna', 'Nikita', 71, np.float64(70.5), np.float64(1.0))]
+swap Neo Dana rate 0.01 declared [0. 0.] mean obs [44.3 42.9] max obs [54 54] ratio 1.08
+swap Neo Dana rate 0.02 declared [0.   0.02] mean obs [49.3 47.4] max obs [59 62] ratio 1.14
+swap Neo Dana rate 0.05 declared [0.2  0.18] mean obs [62.3 60.2] max obs [75 76] ratio 1.28
+swap Neo Dana rate 0.1 declared [0.83 0.82] mean obs [82.8 81.8] max obs [101 102] ratio 1.42
+swap Luna Nikita rate 0.01 declared [0.   0.02] mean obs [57.5 59.9] max obs [75 82] ratio 1.05
+swap Luna Nikita rate 0.02 declared [0.   0.02] mean obs [64.8 67.2] max obs [80 86] ratio 1.11
+swap Luna Nikita rate 0.05 declared [0.23 0.35] mean obs [86.2 87.5] max obs [112 102] ratio 1.26
+swap Luna Nikita rate 0.1 declared [0.92 0.93] mean obs [119.6 120.6] max obs [150 138] ratio 1.39

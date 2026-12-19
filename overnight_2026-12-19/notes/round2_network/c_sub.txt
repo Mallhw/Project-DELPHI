@@ -1,0 +1,56 @@
+raw labels 8354 public-rule pairs 4590
+                   edges  cross_edges  conservative_edges  single  same_type  modularity  clustering  communities  ami_type
+world  null                                                                                                                
+D_iid  bout       243.62       208.96              187.57  137.15      0.142       0.569       0.076         7.13     0.014
+       date       309.16       266.48              265.40  185.50      0.138       0.508       0.082         6.59     0.012
+       global     367.24       287.71              323.83  213.18      0.217       0.467       0.104         5.92     0.055
+       recording  303.41       261.49              258.08  180.59      0.138       0.514       0.081         6.70     0.016
+D_runs bout       216.51       186.47              163.86  123.57      0.139       0.595       0.069         7.44     0.013
+       date       235.74       205.97              200.72  146.33      0.126       0.574       0.063         7.41     0.003
+       global     264.43       211.57              230.16  157.34      0.200       0.536       0.075         6.73     0.041
+       recording  236.00       205.68              200.24  145.74      0.129       0.575       0.063         7.48     0.009
+G_iid  bout       268.74       234.11              209.21  155.06      0.129       0.541       0.081         6.71     0.004
+       date       337.78       295.11              290.81  207.41      0.126       0.482       0.089         6.41     0.003
+       global     340.46       297.74              296.66  210.51      0.125       0.480       0.089         6.37     0.001
+       recording  328.25       287.15              281.47  199.41      0.125       0.491       0.087         6.34     0.001
+R_iid  bout       223.12       185.35              166.14  122.77      0.169       0.599       0.074         7.73     0.033
+       date       333.32       245.84              292.22  191.76      0.263       0.502       0.096         6.35     0.103
+       global     395.49       262.87              355.95  215.69      0.335       0.474       0.129         5.81     0.181
+       recording  279.66       235.49              234.49  161.72      0.158       0.545       0.079         7.04     0.029
+R_runs bout       199.31       166.29              149.72  110.88      0.166       0.620       0.068         8.07     0.037
+       date       257.67       193.71              223.76  151.46      0.248       0.554       0.077         7.09     0.077
+       global     308.58       203.26              274.36  166.71      0.341       0.515       0.109         6.40     0.147
+       recording  224.55       191.77              189.18  135.49      0.146       0.594       0.062         7.57     0.030
+real   bout       193.65       139.25              145.20  120.10      0.281       0.664       0.079         8.60     0.168
+       date       429.45       196.20              407.25  216.70      0.543       0.571       0.254         5.00     0.533
+       global     479.10       203.10              460.95  241.75      0.576       0.580       0.289         5.00     0.548
+       recording  352.40       179.15              321.90  183.05      0.492       0.552       0.188         5.85     0.379
+       variant    258.80       211.80              205.95  169.60      0.182       0.575       0.091         7.40     0.073
+
+global       cross-type   tests 504 BH 4 p<.05 7 Neo_0>Dana_65(11/2.8) Neo_1>Dana_65(25/6.0) Neo_2>Dana_65(26/8.1) Dana_65>Neo_1(18/6.0)
+
+global       within-type  tests 82 BH 38 p<.05 44 Neo_0>Neo_1(17/5.4) Neo_0>Neo_2(36/7.3) Neo_1>Neo_0(21/5.4) Neo_1>Neo_3(15/7.7) Neo_1>Neo_6(8/2.8) Neo_1>Neo_9(6/1.3) Neo_2>Neo_0(21/7.3) Neo_2>Neo_1(29/15.7) Neo_2>Neo_4(5/1.5) Neo_2>Neo_6(10/3.8) Neo_2>Neo_10(7/2.4) Neo_3>Neo_0(9/3.6) Neo_3>Neo_1(18/7.7) Neo_3>Neo_10(9/1.2) Neo_6>Neo_0(8/1.3) Neo_6>Neo_2(18/3.8) Neo_9>Neo_1(5/1.3) Neo_10>Neo_3(7/1.2) Nikita_31>Nikita_33(5/1.6) Nikita_33>Nikita_31(10/1.6) Luna_39>Luna_40(54/31.2) Luna_39>Luna_41(33/15.3) Luna_39>Luna_42(33/18.0) Luna_39>Luna_43(11/2.2) Luna_39>Luna_45(12/4.5) Luna_39>Luna_47(6/1.8) Luna_40>Luna_39(57/31.2) Luna_40>Luna_42(25/6.8) Luna_41>Luna_39(48/15.3) Luna_41>Luna_40(14/5.8) Luna_42>Luna_39(42/18.0) Luna_42>Luna_40(14/6.8) Luna_43>Luna_39(7/2.2) Luna_47>Luna_39(8/1.8) Luna_49>Luna_39(11/2.8) Luna_51>Luna_39(7/2.1) NSW_1_70>NSW_1_73(15/1.9) NSW_1_73>NSW_1_70(15/1.9)
+
+date         cross-type   tests 504 BH 3 p<.05 7 Neo_0>Dana_65(11/3.0) Neo_1>Dana_65(25/9.0) Neo_2>Dana_65(26/7.6)
+
+date         within-type  tests 82 BH 32 p<.05 37 Neo_0>Neo_1(17/6.5) Neo_0>Neo_2(36/11.7) Neo_1>Neo_0(21/6.6) Neo_1>Neo_2(24/12.3) Neo_1>Neo_4(3/0.5) Neo_1>Neo_6(8/2.1) Neo_2>Neo_0(21/11.7) Neo_2>Neo_1(29/12.3) Neo_3>Neo_0(9/4.0) Neo_3>Neo_1(18/8.6) Neo_3>Neo_10(9/2.4) Neo_4>Neo_1(3/0.5) Neo_6>Neo_0(8/2.1) Neo_6>Neo_2(18/8.2) Neo_10>Neo_3(7/2.4) Nikita_33>Nikita_31(10/2.3) Luna_39>Luna_40(54/40.0) Luna_39>Luna_41(33/18.8) Luna_39>Luna_42(33/22.5) Luna_39>Luna_43(11/3.3) Luna_39>Luna_45(12/6.2) Luna_39>Luna_47(6/2.0) Luna_40>Luna_39(57/40.0) Luna_40>Luna_42(25/9.3) Luna_41>Luna_39(48/18.8) Luna_41>Luna_40(14/6.8) Luna_42>Luna_39(42/22.5) Luna_47>Luna_39(8/2.0) Luna_49>Luna_39(11/4.0) Luna_51>Luna_39(7/2.5) NSW_1_70>NSW_1_73(15/2.9) NSW_1_73>NSW_1_70(15/2.9)
+
+recording    cross-type   tests 504 BH 2 p<.05 8 Neo_1>Dana_65(25/11.2) Neo_2>Dana_65(26/10.3)
+
+recording    within-type  tests 82 BH 15 p<.05 25 Neo_0>Neo_2(36/15.8) Neo_1>Neo_0(21/10.6) Neo_1>Neo_6(8/2.5) Neo_2>Neo_1(29/18.1) Neo_3>Neo_10(9/3.6) Neo_6>Neo_0(8/2.6) Neo_6>Neo_2(18/8.8) Nikita_33>Nikita_31(10/3.5) Luna_39>Luna_43(11/4.6) Luna_40>Luna_42(25/11.8) Luna_41>Luna_39(48/24.5) Luna_42>Luna_39(42/28.5) Luna_47>Luna_39(8/2.9) NSW_1_70>NSW_1_73(15/4.1) NSW_1_73>NSW_1_70(15/4.1)
+
+bout         cross-type   tests 504 BH 0 p<.05 3 
+
+bout         within-type  tests 82 BH 0 p<.05 3 
+
+variant      cross-type   tests 504 BH 0 p<.05 6 
+
+variant      within-type  tests 82 BH 0 p<.05 2 
+
+global_runs  cross-type   tests 504 BH 6 p<.05 8 Neo_0>Dana_65(11/2.7) Neo_1>Dana_65(25/4.3) Neo_2>Dana_65(26/5.4) Dana_65>Neo_0(10/2.8) Dana_65>Neo_1(18/4.3) Dana_65>Neo_2(17/5.4)
+
+global_runs  within-type  tests 82 BH 47 p<.05 50 Neo_0>Neo_1(17/3.8) Neo_0>Neo_2(36/4.8) Neo_0>Neo_3(8/3.1) Neo_1>Neo_0(21/3.8) Neo_1>Neo_2(24/7.4) Neo_1>Neo_3(15/4.8) Neo_1>Neo_6(8/2.0) Neo_1>Neo_9(6/0.9) Neo_2>Neo_0(21/4.7) Neo_2>Neo_1(29/7.4) Neo_2>Neo_3(16/6.1) Neo_2>Neo_4(5/1.0) Neo_2>Neo_6(10/2.5) Neo_2>Neo_10(7/1.6) Neo_3>Neo_0(9/3.1) Neo_3>Neo_1(18/4.8) Neo_3>Neo_2(12/6.1) Neo_3>Neo_10(9/1.0) Neo_6>Neo_0(8/1.3) Neo_6>Neo_2(18/2.5) Neo_9>Neo_1(5/0.9) Neo_10>Neo_3(7/1.0) Nikita_31>Nikita_33(5/1.5) Nikita_33>Nikita_31(10/1.5) Luna_39>Luna_40(54/17.9) Luna_39>Luna_41(33/9.3) Luna_39>Luna_42(33/12.2) Luna_39>Luna_43(11/1.3) Luna_39>Luna_45(12/3.0) Luna_39>Luna_47(6/1.2) Luna_39>Luna_48(6/1.5) Luna_39>Luna_49(6/1.8) Luna_40>Luna_39(57/17.9) Luna_40>Luna_41(11/4.7) Luna_40>Luna_42(25/6.2) Luna_41>Luna_39(48/9.3) Luna_41>Luna_40(14/4.7) Luna_42>Luna_39(42/12.2) Luna_42>Luna_40(14/6.2) Luna_43>Luna_39(7/1.3)
+
+rec_runs     cross-type   tests 504 BH 2 p<.05 9 Neo_1>Dana_65(25/10.9) Neo_2>Dana_65(26/9.6)
+
+rec_runs     within-type  tests 82 BH 29 p<.05 35 Neo_0>Neo_1(17/9.7) Neo_0>Neo_2(36/13.9) Neo_1>Neo_0(21/9.8) Neo_1>Neo_2(24/13.9) Neo_1>Neo_6(8/2.3) Neo_2>Neo_1(29/14.1) Neo_2>Neo_3(16/8.0) Neo_3>Neo_1(18/9.3) Neo_3>Neo_10(9/2.9) Neo_6>Neo_0(8/2.7) Neo_6>Neo_2(18/8.1) Neo_10>Neo_3(7/2.9) Nikita_33>Nikita_31(10/3.2) Luna_39>Luna_40(54/32.1) Luna_39>Luna_41(33/17.0) Luna_39>Luna_42(33/21.9) Luna_39>Luna_43(11/3.6) Luna_39>Luna_45(12/6.0) Luna_39>Luna_47(6/2.0) Luna_40>Luna_39(57/32.1) Luna_40>Luna_42(25/11.1) Luna_41>Luna_39(48/16.9) Luna_41>Luna_40(14/6.9) Luna_42>Luna_39(42/21.8) Luna_47>Luna_39(8/2.0) Luna_49>Luna_39(11/4.5) Luna_51>Luna_39(7/2.2) NSW_1_70>NSW_1_73(15/3.2) NSW_1_73>NSW_1_70(15/3.2)

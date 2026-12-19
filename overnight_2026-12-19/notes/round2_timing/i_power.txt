@@ -1,0 +1,67 @@
+## share of no-interaction datasets with ratio / contrast >= observed (100 per model)
+                     null     rotated    boutswap    shared30    shared10     shared5     shared3     shared2     shared1    shared5v    shared2v
+typeshift5_floor(PRIMARY) 0.00 / 0.06 0.00 / 0.01 0.00 / 0.05 0.00 / 0.01 0.00 / 0.01 0.00 / 0.00 0.00 / 0.00 0.00 / 0.00 0.00 / 0.00 0.04 / 0.00
+       typeshift2.5_floor 0.03 / 0.08 0.00 / 0.01 0.00 / 0.07 0.00 / 0.00 0.00 / 0.01 0.00 / 0.00 0.00 / 0.01 0.00 / 0.00 0.32 / 0.00 0.34 / 0.00
+       typeshift1.5_floor 0.04 / 0.08 0.00 / 0.01 0.00 / 0.07 0.00 / 0.00 0.00 / 0.01 0.00 / 0.01 0.00 / 0.00 0.00 / 0.00 0.41 / 0.00 0.53 / 0.00
+     eventjitter5_nofloor 0.00 / 0.06 0.00 / 0.01 0.00 / 0.04 0.00 / 0.00 0.00 / 0.02 0.00 / 0.00 0.00 / 0.01 0.00 / 0.00 0.00 / 0.00 0.00 / 0.00
+       eventjitter5_floor 0.00 / 0.05 0.00 / 0.01 0.00 / 0.04 0.00 / 0.00 0.00 / 0.02 0.00 / 0.00 0.00 / 0.01 0.00 / 0.00 0.00 / 0.00 0.03 / 0.00
+      intervalperm_bout30 0.12 / 0.29 0.00 / 0.07 0.03 / 0.15 0.03 / 0.13 0.00 / 0.07 0.01 / 0.09 0.00 / 0.06 0.00 / 0.09 0.05 / 0.06 0.06 / 0.07
+      intervalperm_bout10 0.31 / 0.41 0.07 / 0.32 0.11 / 0.29 0.15 / 0.27 0.08 / 0.22 0.08 / 0.20 0.09 / 0.31 0.17 / 0.37 0.35 / 0.24 0.54 / 0.35
+       intervalperm_bout3 0.42 / 0.47 0.24 / 0.50 0.36 / 0.43 0.37 / 0.43 0.36 / 0.45 0.35 / 0.40 0.34 / 0.48 0.51 / 0.65 0.68 / 0.42 0.79 / 0.53
+labels ok intervalperm_bout30 {'obs': 99, 'exp': 82.1, 'ratio': 1.207, 'lo': 1.042, 'hi': 1.393, 'p': 0.0067, 'z': 3.2} contrast [1.116 0.947 1.318]
+labels ok intervalperm_bout10 {'obs': 99, 'exp': 94.1, 'ratio': 1.053, 'lo': 0.956, 'hi': 1.151, 'p': 0.3095, 'z': 1.1} contrast [1.043 0.925 1.169]
+labels ok intervalperm_bout3 {'obs': 99, 'exp': 102.3, 'ratio': 0.968, 'lo': 0.921, 'hi': 1.011, 'p': 0.2163, 'z': -1.48} contrast [0.951 0.891 1.008]
+labels ok typeshift2.5_floor {'obs': 99, 'exp': 76.0, 'ratio': 1.303, 'lo': 1.082, 'hi': 1.509, 'p': 0.0166, 'z': 2.78} contrast [1.174 0.939 1.424]
+labels ok eventjitter5_floor {'obs': 99, 'exp': 66.2, 'ratio': 1.494, 'lo': 1.222, 'hi': 1.758, 'p': 0.0033, 'z': 4.23} contrast [1.208 0.953 1.482]
+labels pred intervalperm_bout30 {'obs': 331, 'exp': 274.4, 'ratio': 1.206, 'lo': 1.119, 'hi': 1.297, 'p': 0.0033, 'z': 6.46} contrast [1.143 1.047 1.244]
+labels pred intervalperm_bout10 {'obs': 331, 'exp': 307.4, 'ratio': 1.077, 'lo': 1.02, 'hi': 1.137, 'p': 0.0033, 'z': 3.21} contrast [1.083 1.012 1.159]
+labels pred intervalperm_bout3 {'obs': 331, 'exp': 328.2, 'ratio': 1.009, 'lo': 0.988, 'hi': 1.03, 'p': 0.5524, 'z': 0.71} contrast [1.015 0.985 1.048]
+labels pred typeshift2.5_floor {'obs': 331, 'exp': 249.8, 'ratio': 1.325, 'lo': 1.198, 'hi': 1.436, 'p': 0.0033, 'z': 5.51} contrast [1.31  1.137 1.488]
+labels pred eventjitter5_floor {'obs': 331, 'exp': 215.6, 'ratio': 1.535, 'lo': 1.388, 'hi': 1.676, 'p': 0.0033, 'z': 8.41} contrast [1.328 1.154 1.509]
+no Dana typeshift5_floor(PRIMARY) {'obs': 160, 'exp': 116.6, 'ratio': 1.372, 'lo': 1.196, 'hi': 1.554, 'p': 0.0033, 'z': 4.44} contrast [1.129 0.936 1.363]
+no Dana typeshift1.5_floor {'obs': 160, 'exp': 143.7, 'ratio': 1.113, 'lo': 0.968, 'hi': 1.263, 'p': 0.1231, 'z': 1.59} contrast [1.116 0.927 1.343]
+no Dana eventjitter5_floor {'obs': 160, 'exp': 119.4, 'ratio': 1.34, 'lo': 1.165, 'hi': 1.519, 'p': 0.0033, 'z': 3.82} contrast [1.121 0.927 1.35 ]
+no Dana intervalperm_bout30 {'obs': 160, 'exp': 142.2, 'ratio': 1.125, 'lo': 1.031, 'hi': 1.228, 'p': 0.02, 'z': 2.66} contrast [1.058 0.958 1.179]
+no Dana intervalperm_bout10 {'obs': 160, 'exp': 153.9, 'ratio': 1.04, 'lo': 0.96, 'hi': 1.128, 'p': 0.3195, 'z': 1.08} contrast [1.035 0.945 1.141]
+no Dana intervalperm_bout3 {'obs': 160, 'exp': 156.8, 'ratio': 1.021, 'lo': 0.974, 'hi': 1.072, 'p': 0.3627, 'z': 1.03} contrast [1.02  0.963 1.082]
+## share of no-interaction datasets with ratio / contrast >= observed (100 per model)
+                     null     rotated    boutswap    shared30    shared10     shared5     shared3     shared2     shared1    shared5v    shared2v
+typeshift5_floor(PRIMARY) 0.00 / 0.06 0.00 / 0.01 0.00 / 0.05 0.00 / 0.01 0.00 / 0.01 0.00 / 0.00 0.00 / 0.00 0.00 / 0.00 0.00 / 0.00 0.04 / 0.00
+       typeshift2.5_floor 0.03 / 0.08 0.00 / 0.01 0.00 / 0.07 0.00 / 0.00 0.00 / 0.01 0.00 / 0.00 0.00 / 0.01 0.00 / 0.00 0.32 / 0.00 0.34 / 0.00
+       typeshift1.5_floor 0.04 / 0.08 0.00 / 0.01 0.00 / 0.07 0.00 / 0.00 0.00 / 0.01 0.00 / 0.01 0.00 / 0.00 0.00 / 0.00 0.41 / 0.00 0.53 / 0.00
+     eventjitter5_nofloor 0.00 / 0.06 0.00 / 0.01 0.00 / 0.04 0.00 / 0.00 0.00 / 0.02 0.00 / 0.00 0.00 / 0.01 0.00 / 0.00 0.00 / 0.00 0.00 / 0.00
+       eventjitter5_floor 0.00 / 0.05 0.00 / 0.01 0.00 / 0.04 0.00 / 0.00 0.00 / 0.02 0.00 / 0.00 0.00 / 0.01 0.00 / 0.00 0.00 / 0.00 0.03 / 0.00
+      intervalperm_bout30 0.12 / 0.29 0.00 / 0.07 0.03 / 0.15 0.03 / 0.13 0.00 / 0.07 0.01 / 0.09 0.00 / 0.06 0.00 / 0.09 0.05 / 0.06 0.06 / 0.07
+      intervalperm_bout10 0.31 / 0.41 0.07 / 0.32 0.11 / 0.29 0.15 / 0.27 0.08 / 0.22 0.08 / 0.20 0.09 / 0.31 0.17 / 0.37 0.35 / 0.24 0.54 / 0.35
+       intervalperm_bout3 0.42 / 0.47 0.24 / 0.50 0.36 / 0.43 0.37 / 0.43 0.36 / 0.45 0.35 / 0.40 0.34 / 0.48 0.51 / 0.65 0.68 / 0.42 0.79 / 0.53
+## share of no-interaction datasets with ratio / contrast >= observed (100 per model)
+                     null     rotated    boutswap    shared30    shared10     shared5     shared3     shared2     shared1    shared5v    shared2v
+typeshift5_floor(PRIMARY) 0.00 / 0.06 0.00 / 0.01 0.00 / 0.05 0.00 / 0.01 0.00 / 0.01 0.00 / 0.00 0.00 / 0.00 0.00 / 0.00 0.00 / 0.00 0.04 / 0.00
+       typeshift2.5_floor 0.03 / 0.08 0.00 / 0.01 0.00 / 0.07 0.00 / 0.00 0.00 / 0.01 0.00 / 0.00 0.00 / 0.01 0.00 / 0.00 0.32 / 0.00 0.34 / 0.00
+       typeshift1.5_floor 0.04 / 0.08 0.00 / 0.01 0.00 / 0.07 0.00 / 0.00 0.00 / 0.01 0.00 / 0.01 0.00 / 0.00 0.00 / 0.00 0.41 / 0.00 0.53 / 0.00
+     eventjitter5_nofloor 0.00 / 0.06 0.00 / 0.01 0.00 / 0.04 0.00 / 0.00 0.00 / 0.02 0.00 / 0.00 0.00 / 0.01 0.00 / 0.00 0.00 / 0.00 0.00 / 0.00
+       eventjitter5_floor 0.00 / 0.05 0.00 / 0.01 0.00 / 0.04 0.00 / 0.00 0.00 / 0.02 0.00 / 0.00 0.00 / 0.01 0.00 / 0.00 0.00 / 0.00 0.03 / 0.00
+      intervalperm_bout30 0.12 / 0.29 0.00 / 0.07 0.03 / 0.15 0.03 / 0.13 0.00 / 0.07 0.01 / 0.09 0.00 / 0.06 0.00 / 0.09 0.05 / 0.06 0.06 / 0.07
+      intervalperm_bout10 0.31 / 0.41 0.07 / 0.32 0.11 / 0.29 0.15 / 0.27 0.08 / 0.22 0.08 / 0.20 0.09 / 0.31 0.17 / 0.37 0.35 / 0.24 0.54 / 0.35
+       intervalperm_bout3 0.42 / 0.47 0.24 / 0.50 0.36 / 0.43 0.37 / 0.43 0.36 / 0.45 0.35 / 0.40 0.34 / 0.48 0.51 / 0.65 0.68 / 0.42 0.79 / 0.53
+## power: injected true 0.5-1 s responders in shared5 data
+                               ratio  power  contrast  contrast_power     obs
+n   null                                                                     
+60  typeshift5_floor(PRIMARY)  1.543   1.00     1.497            0.92  154.40
+    typeshift1.5_floor         1.366   1.00     1.467            1.00  154.40
+    eventjitter5_floor         1.444   1.00     1.478            0.92  154.40
+    intervalperm_bout30        1.135   0.84     1.104            0.36  154.40
+    intervalperm_bout10        1.033   0.12     1.032            0.12  154.40
+    intervalperm_bout3         1.012   0.08     1.008            0.08  154.40
+120 typeshift5_floor(PRIMARY)  1.971   1.00     2.048            1.00  197.04
+    typeshift1.5_floor         1.704   1.00     1.986            1.00  197.04
+    eventjitter5_floor         1.853   1.00     2.032            1.00  197.04
+    intervalperm_bout30        1.193   1.00     1.162            0.88  197.04
+    intervalperm_bout10        1.049   0.44     1.044            0.20  197.04
+    intervalperm_bout3         1.008   0.00     1.000            0.00  197.04
+200 typeshift5_floor(PRIMARY)  2.443   1.00     2.826            1.00  243.84
+    typeshift1.5_floor         2.071   1.00     2.731            1.00  243.84
+    eventjitter5_floor         2.315   1.00     2.814            1.00  243.84
+    intervalperm_bout30        1.218   1.00     1.254            0.96  243.84
+    intervalperm_bout10        1.063   0.80     1.088            0.52  243.84
+    intervalperm_bout3         1.015   0.24     1.018            0.04  243.84

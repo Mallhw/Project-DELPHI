@@ -1,0 +1,22 @@
+Written Sat Dec 19 00:51:25 EST 2026 before any main run (only smoke tests on fold 1 of A had been looked at: n-grams 1-5, one LSTM, one transformer, HMMs).
+Scoring everywhere: bits per item = -log2 p(next), lower is better; the first item of each sequence is fed but not scored. 95% intervals resample whole recordings (A,B) or year x 2-minute time blocks (C).
+A. 7,048 joined whistles, 261 recordings, 10 types, 5 folds by recording; 3 folds train, 1 tuning, 1 test.
+   MAIN: transformer (config picked on tuning fold, mean over 3 seeds) minus tuned order-3 count model (the trigram), bits per whistle, paired.
+   Secondary: (i) same transformer with context 64 minus context 1 and 2; (ii) real minus within-recording shuffle for each model;
+   (iii) ordered context minus same context with its order permuted except the last whistle (does order beyond one step matter?);
+   (iv) decayed "what was heard so far" cache baseline (session identity without order). Also date-grouped folds as a check.
+B. Qwen 27B, next-symbol probabilities renormalised over the 10 symbols, on every scored whistle of A.
+   MAIN: LLM shown the same 3 training folds in its prompt minus the same order-3 count model, paired. 
+   Controls: second random symbol mapping; within-recording shuffled data; LLM with no training examples.
+C. Units from 114 h, same pitch tracker as for labelled clips, pieces <0.25 s joined, pitch shape vector-quantised (k-means on training blocks only).
+   Split: year x 2-min block of recording time -> 70/10/20, and any training segment overlapping a test/tuning segment in time in the same year is dropped.
+   MAIN: GPT on shape tokens, K=64, full context minus tuned trigram, test blocks, paired.
+   Secondary: context length; order-permuted context; context swapped with another segment of same year+hydrophone; leave-one-year-out; embedding tokens;
+   transfer: pretraining on 2021-24 only (no overlap possible with the labelled 2019-20 recordings) then fine-tuning on labelled folds, versus from scratch on labelled folds.
+   Surprise: AUC of token surprise for expert type switch, long gap (>1 s), NSW_1 burst; compared with the bigram's surprise.
+D. Sampled sequences from the GPT versus held-out real ones: token rates, repeat rate, run lengths, lag 1-5 mutual information, gap/duration distributions, plus a real-vs-generated classifier; reference = real vs real and trigram samples.
+None of this can show meaning.
+ADDED Sat Dec 19 00:57:41 EST 2026, after A had started but before any A test result was read (coordinator request): renewal baseline (current type + how often it has repeated);
+report what trigram / LSTM / transformer keep over it, overall and on switches. The main comparison is unchanged.
+CHANGED Sat Dec 19 00:57:41 EST 2026, before any C model run: purge only overlaps on DIFFERENT hydrophones in 2023-24 (the only way a moment can appear twice); the first rule dropped >50% of training data.
+ADDED Sat Dec 19 03:37:01 EST 2026, after results were seen, exploratory: order-shuffled pretraining control for transfer (c5); size sweep for the figure and joining-threshold check (a_size.py).

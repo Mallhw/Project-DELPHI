@@ -1,0 +1,18 @@
+before planting thr 9.0 planted 2894 found in whistle 0.677 1072 outside 0.631 1822
+    {'null': 'rotation', 'clips': 964.0, 'n': 1875.0, 'obs': 726.0, 'exp': 692.958, 'ratio': 1.048, 'lo': 0.989, 'hi': 1.108, 'p': 0.096}
+    {'null': 'whistle_perm', 'clips': 934.0, 'n': 1840.0, 'obs': 723.0, 'exp': 687.832, 'ratio': 1.051, 'lo': 1.001, 'hi': 1.105, 'p': 0.056}
+before planting thr 7.0 planted 2898 found in whistle 0.666 1223 outside 0.635 1675
+    {'null': 'rotation', 'clips': 967.0, 'n': 1878.0, 'obs': 815.0, 'exp': 799.806, 'ratio': 1.019, 'lo': 0.966, 'hi': 1.07, 'p': 0.431}
+    {'null': 'whistle_perm', 'clips': 957.0, 'n': 1868.0, 'obs': 813.0, 'exp': 800.272, 'ratio': 1.016, 'lo': 0.971, 'hi': 1.061, 'p': 0.539}
+before planting thr 12.0 planted 2847 found in whistle 0.685 882 outside 0.632 1965
+    {'null': 'rotation', 'clips': 946.0, 'n': 1845.0, 'obs': 604.0, 'exp': 574.708, 'ratio': 1.051, 'lo': 0.983, 'hi': 1.118, 'p': 0.112}
+    {'null': 'whistle_perm', 'clips': 867.0, 'n': 1747.0, 'obs': 595.0, 'exp': 569.072, 'ratio': 1.046, 'lo': 0.988, 'hi': 1.103, 'p': 0.12}
+after planting thr 9.0 planted 2894 found in whistle 0.677 1072 outside 0.631 1822
+    {'null': 'rotation', 'clips': 964.0, 'n': 1875.0, 'obs': 609.0, 'exp': 688.72, 'ratio': 0.884, 'lo': 0.827, 'hi': 0.942, 'p': 0.004}
+    {'null': 'whistle_perm', 'clips': 935.0, 'n': 1842.0, 'obs': 606.0, 'exp': 661.606, 'ratio': 0.916, 'lo': 0.864, 'hi': 0.967, 'p': 0.004}
+after planting thr 7.0 planted 2898 found in whistle 0.666 1223 outside 0.635 1675
+    {'null': 'rotation', 'clips': 967.0, 'n': 1878.0, 'obs': 763.0, 'exp': 800.156, 'ratio': 0.954, 'lo': 0.903, 'hi': 1.005, 'p': 0.084}
+    {'null': 'whistle_perm', 'clips': 957.0, 'n': 1868.0, 'obs': 761.0, 'exp': 788.32, 'ratio': 0.965, 'lo': 0.919, 'hi': 1.01, 'p': 0.152}
+after planting thr 12.0 planted 2847 found in whistle 0.685 882 outside 0.632 1965
+    {'null': 'rotation', 'clips': 948.0, 'n': 1852.0, 'obs': 479.0, 'exp': 570.162, 'ratio': 0.84, 'lo': 0.781, 'hi': 0.9, 'p': 0.004}
+    {'null': 'whistle_perm', 'clips': 862.0, 'n': 1741.0, 'obs': 476.0, 'exp': 540.288, 'ratio': 0.881, 'lo': 0.824, 'hi': 0.939, 'p': 0.004}

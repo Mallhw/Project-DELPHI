@@ -1,0 +1,22 @@
+recording n 5266 recordings 238
+   tf 2124 fine-tuned - tf scratch [-0.074 -0.094 -0.053]
+   tf all fine-tuned - tf scratch [-0.076 -0.096 -0.056]
+   tf all fine-tuned - tf 2124 fine-tuned [-0.002 -0.008  0.004]
+   tf 2124 fine-tuned - ngram2 [-0.151 -0.189 -0.114]
+   tf 2124 fine-tuned - ngram3 adapted from 2124 [-0.143 -0.18  -0.109]
+   tf scratch - ngram2 [-0.077 -0.109 -0.047]
+   ngram3 adapted from 2124 - ngram3 [-0.014 -0.023 -0.004]
+   tf 2124 zero-shot - unigram [0.175 0.098 0.246]
+bout n 2101 recordings 228
+   tf 2124 fine-tuned - tf scratch [-0.158 -0.193 -0.12 ]
+   tf all fine-tuned - tf scratch [-0.166 -0.203 -0.128]
+   tf all fine-tuned - tf 2124 fine-tuned [-0.008 -0.017  0.001]
+   tf 2124 fine-tuned - ngram2 [-0.24  -0.296 -0.192]
+   tf 2124 fine-tuned - ngram3 adapted from 2124 [-0.238 -0.295 -0.187]
+   tf scratch - ngram2 [-0.082 -0.129 -0.043]
+   ngram3 adapted from 2124 - ngram3 [-0.025 -0.047 -0.005]
+   tf 2124 zero-shot - unigram [0.285 0.149 0.411]
+{'ngram': (4, 50)}
+gap bin n 22232 unigram-of-kind ref (order1 is over all kinds) [np.float32(2.209), np.float32(2.191), np.float32(2.192), np.float32(2.202), np.float32(2.204)] GPT 2.163 GPT-4gram [-0.028 -0.034 -0.02 ] context in tokens {3: np.float32(2.189), 6: np.float32(2.174), 9: np.float32(2.168), 12: np.float32(2.166), 24: np.float32(2.164)}
+duration bin n 22232 unigram-of-kind ref (order1 is over all kinds) [np.float32(2.172), np.float32(1.922), np.float32(1.899), np.float32(1.904), np.float32(1.903)] GPT 1.825 GPT-4gram [-0.074 -0.091 -0.061] context in tokens {3: np.float32(1.888), 6: np.float32(1.845), 9: np.float32(1.835), 12: np.float32(1.83), 24: np.float32(1.826)}
+shape n 22232 unigram-of-kind ref (order1 is over all kinds) [np.float32(4.522), np.float32(4.47), np.float32(4.122), np.float32(4.122), np.float32(4.139)] GPT 3.768 GPT-4gram [-0.353 -0.394 -0.315] context in tokens {3: np.float32(4.007), 6: np.float32(3.848), 9: np.float32(3.809), 12: np.float32(3.789), 24: np.float32(3.771)}

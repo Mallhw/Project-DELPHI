@@ -1,0 +1,71 @@
+rating    L   S   U
+cls                
+control  10  27  13
+near     19  21  10
+same     19   0   1
+rating      L     S     U
+cls                      
+control  0.20  0.54  0.26
+near     0.38  0.42  0.20
+same     0.95  0.00  0.05
+near control S vs rest SignificanceResult(statistic=np.float64(0.6168582375478927), pvalue=np.float64(0.31695208865466307)) L vs rest SignificanceResult(statistic=np.float64(2.4516129032258065), pvalue=np.float64(0.07693831551808863))
+near same S vs rest SignificanceResult(statistic=inf, pvalue=np.float64(0.0002933655992889328)) L vs rest SignificanceResult(statistic=np.float64(0.03225806451612903), pvalue=np.float64(9.324368250581147e-06))
+control S ConfidenceInterval(low=np.float64(0.4039887139915748), high=np.float64(0.6703034780777566))
+control L ConfidenceInterval(low=np.float64(0.11243750015776106), high=np.float64(0.33037105932225413))
+near S ConfidenceInterval(low=np.float64(0.2937500335471198), high=np.float64(0.5576655823142176))
+near L ConfidenceInterval(low=np.float64(0.25862789310193596), high=np.float64(0.5184955306900703))
+same S ConfidenceInterval(low=0.0, high=np.float64(0.16112515805281935))
+same L ConfidenceInterval(low=np.float64(0.763868806553258), high=np.float64(0.9911185511992047))
+         cls rating          A          B    gap
+90   control      L      NSW_1    SW_Luna  2.885
+112  control      L      NSW_1     SW_Neo  2.082
+10   control      L    SW_Luna  SW_Nikita  2.158
+88   control      L    SW_Luna     SW_Neo  3.533
+94   control      L    SW_Luna  SW_Nikita  3.800
+119  control      L    SW_Luna     SW_Neo  2.324
+6    control      L     SW_Neo  SW_Yosefa  3.382
+43   control      L  SW_Nikita    SW_Luna  2.339
+97   control      L  SW_Nikita    SW_Luna  3.315
+118  control      L  SW_Yosefa    SW_Nana  2.539
+34   control      U      NSW_2  SW_Yosefa  3.091
+68   control      U      NSW_3      NSW_2  3.103
+17   control      U    SW_Luna      NSW_1  3.521
+27   control      U    SW_Luna  SW_Nikita  2.642
+36   control      U    SW_Luna  SW_Nikita  2.337
+86   control      U    SW_Luna      NSW_1  3.448
+57   control      U     SW_Neo    SW_Luna  2.136
+99   control      U     SW_Neo      NSW_1  3.012
+15   control      U  SW_Nikita     SW_Neo  3.600
+42   control      U  SW_Nikita      NSW_1  2.577
+56   control      U  SW_Nikita    SW_Luna  3.900
+70   control      U  SW_Nikita  SW_Yosefa  3.346
+93   control      U  SW_Yosefa     SW_Neo  3.118
+39      near      L      NSW_1    SW_Luna  0.687
+46      near      L      NSW_1  SW_Yosefa  0.849
+52      near      L      NSW_1     SW_Neo  0.614
+67      near      L      NSW_1    SW_Luna  0.974
+109     near      L      NSW_1    SW_Luna  0.933
+1       near      L    SW_Dana    SW_Luna  0.817
+54      near      L    SW_Dana    SW_Luna  0.590
+2       near      L    SW_Luna      NSW_1  0.641
+53      near      L    SW_Luna     SW_Neo  0.906
+75      near      L    SW_Luna  SW_Nikita  0.982
+35      near      L    SW_Nana    SW_Luna  0.875
+60      near      L    SW_Nana  SW_Yosefa  0.598
+66      near      L    SW_Nana     SW_Shy  0.698
+9       near      L  SW_Nikita    SW_Luna  0.702
+59      near      L  SW_Nikita  SW_Yosefa  0.995
+113     near      L  SW_Nikita    SW_Dana  0.573
+33      near      L  SW_Yosefa     SW_Neo  0.651
+40      near      L  SW_Yosefa     SW_Neo  0.997
+106     near      L  SW_Yosefa     SW_Neo  0.726
+104     near      U      NSW_1     SW_Neo  0.594
+115     near      U      NSW_1    SW_Nana  0.531
+26      near      U    SW_Dana    SW_Luna  0.724
+50      near      U    SW_Dana     SW_Neo  0.990
+76      near      U    SW_Dana  SW_Nikita  0.994
+95      near      U    SW_Dana     SW_Neo  0.894
+41      near      U    SW_Luna  SW_Nikita  0.587
+25      near      U    SW_Nana  SW_Nikita  0.963
+48      near      U    SW_Nana  SW_Nikita  0.919
+73      near      U  SW_Nikita  SW_Yosefa  0.633

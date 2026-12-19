@@ -1,0 +1,69 @@
+share cross by gap bin:
+(-2, 0) 215 215 1.0
+(0, 0.25) 118 118 1.0
+(0.25, 0.5) 106 569 0.186
+(0.5, 1) 240 885 0.271
+(1, 1.5) 163 403 0.404
+(1.5, 2) 100 299 0.334
+(2, 3) 168 469 0.358
+(3, 5) 183 610 0.3
+(5, 10) 243 722 0.337
+label shuffle rec
+   (-2, 0) 215 145.2 ratio 1.48 z 11.2 p_hi 0.002
+   (0, 0.25) 118 79.8 ratio 1.48 z 8.31 p_hi 0.002
+   (0.25, 0.5) 106 348.4 ratio 0.304 z -22.32 p_hi 1.0
+   (0.5, 1) 240 548.9 ratio 0.437 z -22.86 p_hi 1.0
+   (1, 1.5) 163 253.6 ratio 0.643 z -10.58 p_hi 1.0
+   (1.5, 2) 100 185.3 ratio 0.54 z -10.89 p_hi 1.0
+   (2, 3) 168 285.2 ratio 0.589 z -11.9 p_hi 1.0
+   (3, 5) 183 362.5 ratio 0.505 z -16.5 p_hi 1.0
+   (5, 10) 243 429.6 ratio 0.566 z -15.37 p_hi 1.0
+   contrast .5-1 vs neighbours 0.59 null 95% [0.939 1.063]
+   contrast .5-1 vs 1-3 0.74 null 95% [0.937 1.063]
+label shuffle bout
+   (-2, 0) 215 143.4 ratio 1.499 z 12.54 p_hi 0.002
+   (0, 0.25) 118 75.4 ratio 1.565 z 9.43 p_hi 0.002
+   (0.25, 0.5) 106 179.5 ratio 0.59 z -9.41 p_hi 1.0
+   (0.5, 1) 240 292.1 ratio 0.822 z -5.69 p_hi 1.0
+   (1, 1.5) 163 156.9 ratio 1.039 z 0.89 p_hi 0.2136
+   (1.5, 2) 100 100.0 ratio 1.0 z 0.0 p_hi 0.5309
+   (2, 3) 168 174.8 ratio 0.961 z -0.86 p_hi 0.8244
+   (3, 5) 183 205.2 ratio 0.892 z -2.8 p_hi 0.998
+   (5, 10) 243 248.2 ratio 0.979 z -0.58 p_hi 0.7405
+   contrast .5-1 vs neighbours 0.784 null 95% [0.919 1.085]
+   contrast .5-1 vs 1-3 0.822 null 95% [0.909 1.096]
+label shuffle runs
+   (-2, 0) 215 125.2 ratio 1.718 z 16.27 p_hi 0.002
+   (0, 0.25) 118 65.8 ratio 1.794 z 10.81 p_hi 0.002
+   (0.25, 0.5) 106 126.4 ratio 0.838 z -2.9 p_hi 1.0
+   (0.5, 1) 240 222.5 ratio 1.079 z 2.02 p_hi 0.0259
+   (1, 1.5) 163 125.3 ratio 1.301 z 5.87 p_hi 0.002
+   (1.5, 2) 100 80.0 ratio 1.251 z 3.63 p_hi 0.004
+   (2, 3) 168 135.1 ratio 1.244 z 4.79 p_hi 0.002
+   (3, 5) 183 158.4 ratio 1.156 z 3.26 p_hi 0.002
+   (5, 10) 243 203.5 ratio 1.194 z 5.11 p_hi 0.002
+   contrast .5-1 vs neighbours 0.832 null 95% [0.891 1.107]
+   contrast .5-1 vs 1-3 0.853 null 95% [0.892 1.116]
+## simulated no-interaction data through same pipeline (naive event jitter ratio / primary ratio / primary contrast / primary p)
+sigma 30 overlap-dropped 0 naive 1.19 [1.01,1.44] primary 1.10 [0.91,1.28] contrast 1.01 [0.77,1.22] p<.01: 0.00 obs 69 overlaps 83
+sigma 30 overlap-dropped 1 naive 1.40 [1.20,1.69] primary 1.31 [1.11,1.54] contrast 1.03 [0.86,1.24] p<.01: 0.00 obs 71 overlaps 0
+sigma 10 overlap-dropped 0 naive 1.23 [1.05,1.43] primary 1.12 [0.97,1.31] contrast 1.05 [0.87,1.28] p<.01: 0.00 obs 94 overlaps 114
+sigma 10 overlap-dropped 1 naive 1.43 [1.22,1.68] primary 1.32 [1.10,1.53] contrast 1.01 [0.83,1.23] p<.01: 0.00 obs 94 overlaps 0
+sigma 5 overlap-dropped 0 naive 1.26 [1.07,1.54] primary 1.13 [0.98,1.34] contrast 1.02 [0.81,1.28] p<.01: 0.00 obs 113 overlaps 139
+sigma 5 overlap-dropped 1 naive 1.51 [1.22,1.80] primary 1.37 [1.12,1.64] contrast 1.03 [0.78,1.29] p<.01: 0.00 obs 115 overlaps 0
+sigma 2 overlap-dropped 0 naive 1.35 [1.20,1.51] primary 1.16 [1.04,1.30] contrast 0.99 [0.87,1.13] p<.01: 0.00 obs 136 overlaps 171
+sigma 2 overlap-dropped 1 naive 1.62 [1.40,1.82] primary 1.43 [1.23,1.65] contrast 1.02 [0.85,1.19] p<.01: 0.00 obs 139 overlaps 0
+## overlap avoidance weight in null
+-1 overlap obs/exp 0.564 {'obs': 240, 'exp': 119.5, 'ratio': 2.008, 'lo': 1.757, 'hi': 2.258, 'p': 0.004, 'z': 12.12} [1.367 1.157 1.603]
+-0.5 overlap obs/exp 0.805 {'obs': 240, 'exp': 135.0, 'ratio': 1.777, 'lo': 1.563, 'hi': 1.991, 'p': 0.004, 'z': 10.18} [1.355 1.151 1.582]
+0.5 overlap obs/exp 1.845 {'obs': 240, 'exp': 157.6, 'ratio': 1.522, 'lo': 1.341, 'hi': 1.706, 'p': 0.004, 'z': 7.38} [1.34  1.145 1.562]
+1 overlap obs/exp 2.78 {'obs': 240, 'exp': 163.0, 'ratio': 1.472, 'lo': 1.3, 'hi': 1.652, 'p': 0.004, 'z': 6.19} [1.348 1.152 1.567]
+2 overlap obs/exp 6.631 {'obs': 240, 'exp': 168.5, 'ratio': 1.424, 'lo': 1.265, 'hi': 1.589, 'p': 0.004, 'z': 6.02} [1.366 1.172 1.584]
+## sandwiches: middle of A-B-A vs A-B-C around the 0.5-1 pairs
+{'ABA': np.int64(87), 'tot': 240}
+## label-error simulation: q of labels flipped to another type (freq weighted); excess cross .5-1 pairs created
+0.01 {'(-2, 0)': 11.8, '(0, 0.25)': 6.2, '(0.25, 0.5)': 7.2, '(0.5, 1)': 8.5, '(1, 1.5)': 4.2, '(1.5, 2)': 3.2, '(2, 3)': 4.3, '(3, 5)': 6.4, '(5, 10)': 6.8}
+0.02 {'(-2, 0)': 21.7, '(0, 0.25)': 13.9, '(0.25, 0.5)': 13.4, '(0.5, 1)': 17.5, '(1, 1.5)': 5.2, '(1.5, 2)': 5.3, '(2, 3)': 7.9, '(3, 5)': 10.9, '(5, 10)': 12.7}
+0.05 {'(-2, 0)': 54.4, '(0, 0.25)': 28.9, '(0.25, 0.5)': 30.8, '(0.5, 1)': 39.8, '(1, 1.5)': 14.0, '(1.5, 2)': 13.0, '(2, 3)': 18.8, '(3, 5)': 28.1, '(5, 10)': 32.1}
+0.1 {'(-2, 0)': 102.8, '(0, 0.25)': 60.4, '(0.25, 0.5)': 62.3, '(0.5, 1)': 86.4, '(1, 1.5)': 28.4, '(1.5, 2)': 23.8, '(2, 3)': 34.7, '(3, 5)': 51.9, '(5, 10)': 62.1}
+nice $P -I d_labels_sims.py "$PWD"  157.03s user 1.16s system 99% cpu 2:38.93 total

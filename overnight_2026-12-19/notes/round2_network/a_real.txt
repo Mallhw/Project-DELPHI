@@ -1,0 +1,38 @@
+joined whistles 7048 recs 261 dates 72
+{'Luna': np.int64(2303), 'Neo': np.int64(1868), 'Nikita': np.int64(824), 'NSW_1': np.int64(550), 'Yosefa': np.int64(585), 'Nana': np.int64(449), 'Dana': np.int64(322), 'Shy': np.int64(75), 'NSW_3': np.int64(45), 'NSW_2': np.int64(27)}
+transitions 3330 cross 1074
+        Luna  Neo  Nikita  NSW_1  Yosefa  Nana  Dana  Shy  NSW_3  NSW_2
+Luna     989   51      71     41      27    17    15    3      2      1
+Neo       52  680      22      5      29    10    89    6      4      3
+Nikita    82   21     213     18      20     5    17    0      1      2
+NSW_1     35   12      13    188       8     1     7    2      1      0
+Yosefa    37   36      18      8      53    24    13    2      0      0
+Nana      10   12       9      1      45   106     3    2      0      0
+Dana      28   66      17      3      10     6    20    1      1      0
+Shy        2    3       1      2       3     2     1    4      0      1
+NSW_3      2    2       0      0       0     0     2    0      0      1
+NSW_2      1    3       0      0       2     0     0    1      0      3
+
+global        17s crossNull 2631  BH links 3  p<.05 3 : Neo>Dana(89/40) Nana>Yosefa(45/18) Dana>Neo(66/40)
+
+date          1s crossNull 2401  BH links 3  p<.05 3 : Neo>Dana(89/40) Nana>Yosefa(45/18) Dana>Neo(66/40)
+
+recording     1s crossNull 2049  BH links 3  p<.05 3 : Neo>Dana(89/46) Nana>Yosefa(45/22) Dana>Neo(66/46)
+
+bout          1s crossNull 1180  BH links 1  p<.05 2 : Neo>Dana(89/62)
+
+global_runs   12s crossNull 1074  BH links 6  p<.05 8 : Luna>Nikita(71/48) Luna>NSW_1(41/25) Neo>Dana(89/19) Nikita>Luna(82/48) Nana>Yosefa(45/15) Dana>Neo(66/19)
+
+date_runs     11s crossNull 1074  BH links 7  p<.05 8 : Luna>Nikita(71/52) Luna>NSW_1(41/25) Neo>Dana(89/26) Nikita>Luna(82/52) Yosefa>Nana(24/14) Nana>Yosefa(45/14) Dana>Neo(66/26)
+
+rec_runs      11s crossNull 1074  BH links 4  p<.05 8 : Neo>Dana(89/46) Nikita>Luna(82/59) Nana>Yosefa(45/20) Dana>Neo(66/42)
+
+bout_runs     14s crossNull 1074  BH links 1  p<.05 3 : Nana>Yosefa(45/30)
+
+rotation      8s crossNull 303  BH links 36  p<.05 43 : Luna>Neo(51/23) Luna>Nikita(71/15) Luna>NSW_1(41/9) Luna>Yosefa(27/11) Luna>Nana(17/6) Luna>Dana(15/5) Neo>Luna(52/23) Neo>Nikita(22/8) Neo>Yosefa(29/12) Neo>Dana(89/11) Neo>Shy(6/1) Neo>NSW_3(4/1) Nikita>Luna(82/18) Nikita>Neo(21/9) Nikita>NSW_1(18/4) Nikita>Yosefa(20/4) Nikita>Dana(17/2) NSW_1>Luna(35/10) NSW_1>Nikita(13/4) NSW_1>Yosefa(8/3) NSW_1>Dana(7/1) Yosefa>Luna(37/12) Yosefa>Neo(36/13) Yosefa>Nikita(18/4) Yosefa>NSW_1(8/3) Yosefa>Nana(24/3) Yosefa>Dana(13/2) Nana>Nikita(9/3) Nana>Yosefa(45/3) Dana>Luna(28/5) Dana>Neo(66/11) Dana>Nikita(17/2) Dana>Yosefa(10/2) Dana>Nana(6/1) Shy>Yosefa(3/1) NSW_3>Dana(2/0)
+
+jitter5       5s crossNull 859  BH links 3  p<.05 15 : Neo>Dana(89/56) Dana>Luna(28/17) Dana>Neo(66/44)
+
+intervals     17s crossNull 608  BH links 22  p<.05 26 : Luna>Neo(51/27) Luna>Nikita(71/36) Luna>NSW_1(41/16) Luna>Yosefa(27/16) Luna>Nana(17/10) Luna>Dana(15/8) Neo>Luna(52/28) Neo>Nikita(22/13) Neo>Yosefa(29/18) Neo>Dana(89/28) Nikita>Luna(82/37) Nikita>Yosefa(20/10) Nikita>Dana(17/10) NSW_1>Luna(35/17) Yosefa>Luna(37/20) Yosefa>Neo(36/21) Yosefa>Nikita(18/8) Yosefa>Nana(24/12) Nana>Yosefa(45/25) Dana>Luna(28/11) Dana>Neo(66/26) Dana>Nikita(17/6)
+
+each_whistle  10s crossNull 450  BH links 31  p<.05 36 : Luna>Neo(51/37) Luna>Nikita(71/26) Luna>NSW_1(41/16) Luna>Yosefa(27/16) Luna>Dana(15/7) Neo>Luna(52/37) Neo>Nikita(22/12) Neo>Yosefa(29/16) Neo>Dana(89/12) Neo>Shy(6/2) Nikita>Luna(82/28) Nikita>Neo(21/13) Nikita>NSW_1(18/7) Nikita>Yosefa(20/5) Nikita>Dana(17/3) NSW_1>Luna(35/17) NSW_1>Nikita(13/6) NSW_1>Dana(7/2) Yosefa>Luna(37/17) Yosefa>Neo(36/17) Yosefa>Nikita(18/5) Yosefa>Nana(24/5) Yosefa>Dana(13/2) Nana>Nikita(9/4) Nana>Yosefa(45/5) Dana>Luna(28/7) Dana>Neo(66/12) Dana>Nikita(17/3) Dana>Yosefa(10/2) Dana>Nana(6/2) NSW_3>Dana(2/0)

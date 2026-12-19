@@ -1,0 +1,12 @@
+jitter 10 ov>0.3 same=True: pairs 139 (sd 13), P(confirm)=0.600, expected confirmed 83.5
+jitter 10 ov>0.3 same=False: pairs 77 (sd 9), P(confirm)=0.628, expected confirmed 48.3
+jitter 10 ov>0.1 same=True: pairs 261 (sd 18), P(confirm)=0.372, expected confirmed 97.3
+jitter 10 ov>0.1 same=False: pairs 136 (sd 13), P(confirm)=0.492, expected confirmed 66.8
+jitter 30 ov>0.3 same=True: pairs 111 (sd 12), P(confirm)=0.600, expected confirmed 66.5
+jitter 30 ov>0.3 same=False: pairs 60 (sd 9), P(confirm)=0.648, expected confirmed 39.1
+jitter 30 ov>0.1 same=True: pairs 205 (sd 20), P(confirm)=0.328, expected confirmed 67.1
+jitter 30 ov>0.1 same=False: pairs 107 (sd 13), P(confirm)=0.428, expected confirmed 46.0
+jitter 1000000000.0 ov>0.3 same=True: pairs 18 (sd 5), P(confirm)=0.548, expected confirmed 10.0
+jitter 1000000000.0 ov>0.3 same=False: pairs 23 (sd 4), P(confirm)=0.552, expected confirmed 12.4
+jitter 1000000000.0 ov>0.1 same=True: pairs 34 (sd 8), P(confirm)=0.400, expected confirmed 13.5
+jitter 1000000000.0 ov>0.1 same=False: pairs 42 (sd 7), P(confirm)=0.356, expected confirmed 14.9
