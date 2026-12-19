@@ -160,3 +160,18 @@ Each whistle is scored only on its *unoverlapped* part: the leader before the fo
   - The tracker can be pulled by the leader's tail in the follower's clip.
   - The second whistle could be Neo's own variant rather than another animal's copy.
   - Caller identity is unknown.
+
+### Addendum 3: one caller or two? Loudness test fails its control (`p4_network/two_callers.py`)
+
+Idea: two dolphins at different distances should differ more in received level than one dolphin repeating itself.
+
+- **Results (median level difference):**
+
+  | Pair type | Level difference |
+  |---|---|
+  | Quick self-repeats (one dolphin) | 3.3 dB |
+  | Overlapping *different*-type pairs (two dolphins) | 2.3 dB |
+  | Overlapping *same*-type pairs | 2.1 dB |
+
+- **The test is uninformative.** The two-dolphin control shows a *smaller* difference than the one-dolphin control. That's likely because the dataset's SNR is measured against the background noise in each whistle's own window, which overlapping whistles share, and because whistle loudness varies a lot within one animal.
+- **Next step:** caller identity needs localisation (simultaneous multi-hydrophone recording) or video.
