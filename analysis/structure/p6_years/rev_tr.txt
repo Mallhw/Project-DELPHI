@@ -1,0 +1,11 @@
+Impulse shape, log(decay time / rise time): > 0 = sharp onset + slow tail (normal), < 0 = slow build + sharp end (reversed)
+             n  median  share_normal
+grp                                 
+2019 ch0   616    0.37          0.74
+2020 ch0   448    0.59          0.74
+2021 ch0   772    0.32          0.67
+2023 ch0  1191    0.34          0.66
+2023 ch1  1401    0.41          0.70
+2023 ch2   495    0.22          0.60
+2024 ch0   129    0.29          0.73
+2024 ch1  1161    0.41          0.70
