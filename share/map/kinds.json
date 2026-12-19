@@ -1,0 +1,56 @@
+[
+ {
+  "name": "Fragments or likely false alarms",
+  "color": "#bdbdbd",
+  "n": 28080,
+  "label": [
+   -8618,
+   124
+  ]
+ },
+ {
+  "name": "Whistles with loud bursts",
+  "color": "#ec4647",
+  "n": 11772,
+  "label": [
+   -917,
+   506
+  ]
+ },
+ {
+  "name": "Noisy 2023 recordings",
+  "color": "#6a4ce2",
+  "n": 28903,
+  "label": [
+   1932,
+   -7792
+  ]
+ },
+ {
+  "name": "Single whistles, 2021–23",
+  "color": "#00b894",
+  "n": 53442,
+  "label": [
+   433,
+   6452
+  ]
+ },
+ {
+  "name": "Near expert-labelled whistles",
+  "color": "#257de0",
+  "n": 19428,
+  "label": [
+   -4680,
+   -3637
+  ]
+ },
+ {
+  "name": "Same whistle, over and over",
+  "color": "#f47230",
+  "n": 20354,
+  "label": [
+   8432,
+   2008
+  ]
+ }
+]
