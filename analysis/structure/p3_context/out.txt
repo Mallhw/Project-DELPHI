@@ -1,0 +1,8 @@
+Within-recording permutation tests (1000 perms). shape_effect = observed / null-mean distance between repeat and switch mean contours
+     type  n_repeat  n_switch  subtype_p  shape_effect  shape_p  switch_minus_repeat_pitch_kHz  dur_diff_s  snr_repeat  snr_switch          shape_depends_on_who_p
+  SW_Luna      1230       256      0.009          1.54    0.160                          -0.27       0.035        14.0        12.9 0.146 (5 previous types, n=183)
+   SW_Neo       888       226      0.025          1.24    0.235                          -0.13       0.046        14.5        15.1 0.343 (4 previous types, n=178)
+SW_Nikita       224       127      0.040          1.54    0.161                          -1.07       0.017        13.4        13.0                             n/a
+  SW_Nana        88        45      0.015          1.15    0.297                          -0.26      -0.033        14.2        12.6                             n/a
+SW_Yosefa        50        67      0.160          0.95    0.465                           0.07       0.042        13.9        11.3                             n/a
+    NSW_1       170        71      0.478          0.78    0.627                           0.06      -0.020        13.4        13.7  0.127 (2 previous types, n=51)

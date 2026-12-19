@@ -1,0 +1,11 @@
+tok,order,seed,fold,model,bits,n
+tok_sub,bout,1,0,gru,4.202084785234668,1700
+tok_sub,bout,1,0,gru+gap,4.134647292143645,1700
+tok_sub,bout,1,1,gru,4.40029203863164,1774
+tok_sub,bout,1,1,gru+gap,4.3784216928520205,1774
+tok_sub,bout,1,2,gru,4.512694739756046,1547
+tok_sub,bout,1,2,gru+gap,4.480108498966467,1547
+tok_sub,bout,1,3,gru,4.431705357742336,1439
+tok_sub,bout,1,3,gru+gap,4.341711308094751,1439
+tok_sub,bout,1,4,gru,4.353958536627993,1894
+tok_sub,bout,1,4,gru+gap,4.291791967820614,1894

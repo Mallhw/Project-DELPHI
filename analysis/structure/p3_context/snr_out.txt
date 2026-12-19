@@ -1,0 +1,7 @@
+SW_Luna: sub-type depends on repeat/switch, permuting within recording x SNR tercile: p=0.007 (n=1486); biggest shifts: sub-type 40: 60% repeat vs 50% switch, sub-type 51: 1% repeat vs 4% switch
+SW_Neo: sub-type depends on repeat/switch, permuting within recording x SNR tercile: p=0.025 (n=1114); biggest shifts: sub-type 3: 40% repeat vs 34% switch, sub-type 2: 18% repeat vs 23% switch
+SW_Nikita: sub-type depends on repeat/switch, permuting within recording x SNR tercile: p=0.116 (n=351); biggest shifts: sub-type 32: 25% repeat vs 17% switch, sub-type 25: 15% repeat vs 7% switch
+SW_Nana: sub-type depends on repeat/switch, permuting within recording x SNR tercile: p=0.114 (n=133); biggest shifts: sub-type 17: 41% repeat vs 24% switch, sub-type 19: 0% repeat vs 9% switch
+SW_Yosefa: sub-type depends on repeat/switch, permuting within recording x SNR tercile: p=0.252 (n=117); biggest shifts: sub-type 58: 34% repeat vs 43% switch, sub-type 60: 0% repeat vs 7% switch
+NSW_1: sub-type depends on repeat/switch, permuting within recording x SNR tercile: p=0.614 (n=241); biggest shifts: sub-type 75: 10% repeat vs 3% switch, sub-type 76: 9% repeat vs 14% switch
+combined (Fisher) across the 6 types: p=0.0031
